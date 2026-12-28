@@ -33,18 +33,26 @@ def net_monthly_zar(usd_month: float, fx: float) -> float:
     return (annual - sars_tax(annual)) / 12
 
 
+def net_from_zar(zar_month: float) -> float:
+    """Take-home rand per month for a gross rand monthly income."""
+    annual = zar_month * 12
+    return (annual - sars_tax(annual)) / 12
+
+
 def parse_salary_text(text: str) -> Optional[dict]:
     """Return {low, high, period, currency} from free text such as '$40-60/hour', or None."""
     if not text:
         return None
     lowered = text.lower()
-    if not (re.search(r"[$€£]", text) or re.search(r"\b(usd|eur|gbp)\b", lowered) or re.search(r"\d\s?k\b", lowered)):
+    if not (re.search(r"[$€£]", text) or re.search(r"\b(usd|eur|gbp|zar)\b", lowered) or re.search(r"\bR\s?\d", text) or re.search(r"\d\s?k\b", lowered)):
         return None
     currency = "USD"
     if "€" in text or "eur" in lowered:
         currency = "EUR"
     elif "£" in text or "gbp" in lowered:
         currency = "GBP"
+    elif re.search(r"\bzar\b|\bR\s?\d", text):
+        currency = "ZAR"
 
     values, ks = [], []
     for m in _NUM.finditer(text):
@@ -164,15 +172,21 @@ def enrich(pay: Optional[dict], fx: float, hours_per_week: float) -> Optional[di
     if not pay or not plausible(pay):
         return None
     out = dict(pay)
-    if pay.get("currency") != "USD":
+    if out["high"] > 5 * out["low"]:
+        out["high"] = out["low"]  # a very wide band is usually several roles or noise
+    lo = monthly_usd(out["low"], out["period"], hours_per_week)
+    hi = monthly_usd(out["high"], out["period"], hours_per_week)
+    cur = out.get("currency")
+    if cur == "USD":
+        out.update(
+            usd_month_low=round(lo), usd_month_high=round(hi),
+            net_zar_low=round(net_monthly_zar(lo, fx)), net_zar_high=round(net_monthly_zar(hi, fx)),
+        )
+    elif cur == "ZAR":
+        out.update(
+            usd_month_low=round(lo / fx), usd_month_high=round(hi / fx),
+            net_zar_low=round(net_from_zar(lo)), net_zar_high=round(net_from_zar(hi)),
+        )
+    else:
         out.update(usd_month_low=None, usd_month_high=None, net_zar_low=None, net_zar_high=None)
-        return out
-    lo = monthly_usd(pay["low"], pay["period"], hours_per_week)
-    hi = monthly_usd(pay["high"], pay["period"], hours_per_week)
-    out.update(
-        usd_month_low=round(lo),
-        usd_month_high=round(hi),
-        net_zar_low=round(net_monthly_zar(lo, fx)),
-        net_zar_high=round(net_monthly_zar(hi, fx)),
-    )
     return out

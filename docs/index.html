@@ -148,14 +148,19 @@ function monthlyUsd(amount,period,hpw){
 }
 function payFor(job,fx,hpw){
   const p=job.pay;
-  if(!p||p.currency!=='USD')return null;
-  const lo=monthlyUsd(p.low,p.period,hpw),hi=monthlyUsd(p.high,p.period,hpw);
+  if(!p||(p.currency!=='USD'&&p.currency!=='ZAR'))return null;
+  const hiRaw=p.high>5*p.low?p.low:p.high;
+  const lo=monthlyUsd(p.low,p.period,hpw),hi=monthlyUsd(hiRaw,p.period,hpw);
+  if(p.currency==='ZAR'){
+    const net=z=>{const a=z*12;return (a-sarsTax(a))/12;};
+    return {usdLo:lo/fx,usdHi:hi/fx,netLo:net(lo),netHi:net(hi)};
+  }
   return {usdLo:lo,usdHi:hi,netLo:netMonthly(lo,fx),netHi:netMonthly(hi,fx)};
 }
 function rateText(p){
   const per={hour:'/hr',week:'/wk',month:'/mo',year:'/yr'}[p.period]||'';
   const a=Math.round(p.low).toLocaleString('en-US'),b=Math.round(p.high).toLocaleString('en-US');
-  const sym=p.currency==='USD'?'$':p.currency+' ';
+  const sym=p.currency==='USD'?'$':p.currency==='ZAR'?'R ':p.currency+' ';
   return p.low===p.high?sym+a+per:sym+a+' to '+b+per;
 }
 
@@ -199,7 +204,7 @@ function card(j,pay){
   }else if(hrs.mode==='overlap'||hrs.mode==='flexible')hoursText=hrs.note;
   const netNode=pay&&pay.netLo>0
     ?h('div',{class:'net'},pay.netHi>pay.netLo*1.02?zar(pay.netLo)+' to '+zar(pay.netHi):zar(pay.netLo),h('span',{class:'sub'},' /mo'))
-    :h('div',{class:'net none'},j.pay&&j.pay.currency!=='USD'?'Pay in '+j.pay.currency+', not converted':'Pay not listed');
+    :h('div',{class:'net none'},j.pay&&j.pay.currency!=='USD'&&j.pay.currency!=='ZAR'?'Pay in '+j.pay.currency+', not converted':'Pay not listed');
   const sub=pay?h('div',{class:'sub'},usd(pay.usdLo)+(pay.usdHi>pay.usdLo*1.02?' to '+usd(pay.usdHi):'')+' gross per month, listed '+rateText(j.pay)):null;
   return h('article',{class:'card'},
     h('div',{},h('h2',{},title),h('div',{class:'co'},[j.company||'Company not listed','  ·  ',(DATA.meta.sources[j.source]||{}).name||j.source,j.posted?'  ·  '+j.posted:''].join(''))),

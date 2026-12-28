@@ -34,8 +34,12 @@ class EligibilityTests(unittest.TestCase):
     def test_no_signal_unclear(self):
         self.assertEqual(self.label("Writer", "Write articles.", ""), "Unclear")
 
-    def test_conflict_unclear(self):
-        self.assertEqual(self.label("Dev", "Worldwide team, but US citizens only for this role.", ""), "Unclear")
+    def test_hard_exclusion_beats_open_signal(self):
+        self.assertEqual(self.label("Dev", "Worldwide team, but US citizens only for this role.", ""), "Excluded")
+        self.assertEqual(self.label("Engineer (TS/SCI)", "Must be a U.S. Citizen.", "Anywhere in the World"), "Excluded")
+
+    def test_soft_conflict_unclear(self):
+        self.assertEqual(self.label("AE", "Benefits for eligible US-based employees.", "Anywhere in the World"), "Unclear")
 
     def test_pronoun_us_not_flagged(self):
         self.assertNotEqual(self.label("Writer", "Join us only if you love writing.", ""), "Excluded")
@@ -57,7 +61,7 @@ class RegressionFromLiveRun(unittest.TestCase):
 
     def test_region_in_title_conflicts_with_open_location(self):
         self.assertEqual(self.label("Lifecycle CRM Lead EU", "Join our team.", "Anywhere in the World"), "Unclear")
-        self.assertEqual(self.label("Support Rep (US-REMOTE)", "Help customers.", "Anywhere in the World"), "Unclear")
+        self.assertEqual(self.label("Support Rep (US-REMOTE)", "Help customers.", "Anywhere in the World"), "Excluded")
         self.assertEqual(self.label("Assistant Manager - Western Europe", "Grow accounts.", "Anywhere in the World"), "Unclear")
 
     def test_restrictive_location_beats_boilerplate(self):
@@ -99,6 +103,20 @@ class PayPhraseTests(unittest.TestCase):
     def test_implausible_pay_dropped(self):
         self.assertIsNone(pay.enrich({"low": 0.3, "high": 0.31, "period": "hour", "currency": "USD"}, 18, 30))
         self.assertIsNone(pay.enrich({"low": 80, "high": 110, "period": "year", "currency": "USD"}, 18, 30))
+
+
+class ZarPayTests(unittest.TestCase):
+    def test_zar_pay_nets_without_fx(self):
+        e = pay.enrich({"low": 40000, "high": 40000, "period": "month", "currency": "ZAR"}, 18, 30)
+        self.assertEqual(e["net_zar_low"], round(pay.net_from_zar(40000)))
+        self.assertEqual(e["usd_month_low"], round(40000 / 18))
+
+    def test_zar_detected(self):
+        self.assertEqual(pay.parse_salary_text("R35,000 per month")["currency"], "ZAR")
+
+    def test_wide_band_collapses_to_low(self):
+        e = pay.enrich({"low": 52000, "high": 353000, "period": "year", "currency": "USD"}, 18, 30)
+        self.assertEqual(e["high"], 52000)
 
 
 class LlmParseTests(unittest.TestCase):

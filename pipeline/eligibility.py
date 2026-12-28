@@ -13,19 +13,23 @@ from . import config
 
 US = r"(?-i:U\.?S\.?A?\.?)"
 
-# Text that rules a South African out.
-EXCLUDE = [
+# Hard exclusions beat any open signal. Soft ones only create a conflict (Unclear), because phrases like
+# "benefits for US-based employees" are often boilerplate in a listing that is open to everyone.
+HARD = [
     r"\b" + US + r"[- ]+only\b",
     r"\bunited states[- ]only\b",
     r"\b(?-i:US|USA)[- ]remote\b",
     r"\b(?:authori[sz]ed|eligible|permitted|legally able|legally allowed) to work (?:legally )?in the (?:" + US + r"|united states)",
     r"\b(?:must|need to|required to) (?:currently )?(?:reside|live|be (?:located|based|living)) in (?:the )?(?:" + US + r"|united states|canada|uk|united kingdom|europe)",
-    r"\b(?:(?-i:US|USA)|united states|american)[- ](?:based|residents?|citizens?)\b",
+    r"\b(?:(?-i:US|USA|U\.S\.)|united states|american)[- ]citizens?\b",
     r"\b(?:canada|canadian|uk|united kingdom|europe|european|eu|latam|latin america|apac|australia|india|philippines)[- ]+only\b",
     r"\bno (?:international|overseas|offshore) (?:candidates|applicants)\b",
     r"\b(?:do not|don't|cannot|can't|unable to) (?:accept|consider|hire) (?:international|overseas|offshore|candidates outside|applicants outside)",
     r"\bW-?2 only\b",
-    r"\b(?:secret|top secret|ts/sci) (?:security )?clearance\b|\bactive (?:security )?clearance\b",
+    r"\b(?:secret|top secret|ts/sci) (?:security )?clearance\b|\bactive (?:security )?clearance\b|\bTS/SCI\b",
+]
+SOFT = [
+    r"\b(?:(?-i:US|USA)|united states|american)[- ](?:based|residents?)\b",
 ]
 
 # A region named in the job title means the role is aimed at that region.
@@ -80,7 +84,8 @@ SCAM = [
     r"\bneeded urgently\b|\burgently (?:needed|hiring)\b",
 ]
 
-_EXC = [re.compile(p, re.I) for p in EXCLUDE]
+_HARD = [re.compile(p, re.I) for p in HARD]
+_SOFT = [re.compile(p, re.I) for p in SOFT]
 _OPEN_S = [re.compile(p, re.I) for p in OPEN_STRONG]
 _OPEN_W = [re.compile(p, re.I) for p in OPEN_WEAK]
 _SCAM = [re.compile(p, re.I | re.S) for p in SCAM]
@@ -146,7 +151,11 @@ def classify(title: str, text: str, location: str = "") -> Verdict:
 
     body = f"{title}. {text}"[: config.RULE_TEXT_CHARS]
 
-    exc = _first(_EXC, body)
+    hard = _first(_HARD, body)
+    if hard:
+        return Verdict("Excluded", hard, exclude_hits=[hard])
+
+    exc = _first(_SOFT, body)
     if not exc:
         m = TITLE_REGION.search(title or "")
         if m:
