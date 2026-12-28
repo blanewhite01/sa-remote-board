@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SA remote board</title>
+<meta name="claude:search" content="A dark job board of remote roles screened for South African eligibility. Each card shows whether South Africans can apply with a quoted reason, the working hours converted to South African time, and an estimated monthly take-home in rand after SARS tax. Filters cover eligibility, category, late-night hours and minimum pay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: header, status strip, filter bar, responsive card grid, source credits. Single dark theme by choice. */
+  --bg:#0e1520;--surface:#152030;--raised:#1b2a3d;--line:#27384e;
+  --text:#e7eef8;--muted:#92a4bb;--accent:#4cc3d9;
+  --good:#52c28f;--warn:#e9a93b;--bad:#ea6b62;
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'IBM Plex Sans',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:15px;line-height:1.5}
+body{padding:24px 16px 56px}
+main{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1,h2{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:30px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header p{margin:4px 0 0;color:var(--muted);max-width:64ch}
+.banner{background:rgba(233,169,59,.12);border:1px solid var(--warn);color:var(--warn);border-radius:10px;padding:10px 14px;font-size:14px}
+.banner.bad{background:rgba(234,107,98,.12);border-color:var(--bad);color:var(--bad)}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tile .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.tile .v{font-family:var(--mono);font-size:24px;font-weight:500}
+.tile .s{font-size:12px;color:var(--muted)}
+.filters{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+label.inline{flex-direction:row;align-items:center;gap:8px;color:var(--text);font-size:14px}
+input,select{font:inherit;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:8px 10px;color:var(--text);width:100%}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent);padding:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{background:var(--raised);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;color:var(--text);font:inherit;font-size:13px}
+.chip[aria-pressed="true"]{background:var(--accent);color:#06222a;border-color:var(--accent);font-weight:600}
+.result-line{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card h2{font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.card h2 a{color:var(--text);text-decoration:none}
+.card h2 a:hover{color:var(--accent);text-decoration:underline}
+.co{color:var(--muted);font-size:13px}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:500;border:1px solid var(--line);white-space:nowrap}
+.el-Open{color:var(--good);border-color:var(--good)}
+.el-Likely{color:var(--accent);border-color:var(--accent)}
+.el-Unclear{color:var(--warn);border-color:var(--warn)}
+.risk{color:var(--bad);border-color:var(--bad)}
+.net{font-family:var(--mono);font-size:22px;font-weight:500;color:var(--good)}
+.net.none{color:var(--muted);font-size:15px}
+.sub{color:var(--muted);font-size:12px;font-family:var(--mono)}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:13px;border-top:1px solid var(--line);padding-top:8px}
+.row .k{color:var(--muted)}
+.late{color:var(--warn)}
+.quote{margin:0;color:var(--muted);font-size:13px;font-style:italic;border-left:2px solid var(--line);padding-left:10px;overflow-wrap:anywhere}
+.snip{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.empty{padding:40px 12px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:12px}
+footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--accent)}
+@media(prefers-reduced-motion:no-preference){.card{transition:border-color .15s}.card:hover{border-color:var(--accent)}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>SA remote board</h1>
+    <p>Remote roles screened for South African eligibility, with working hours in your time and take-home pay in rand.</p>
+  </header>
+
+  <div id="banner" hidden></div>
+  <section class="strip" id="strip" aria-label="Summary"></section>
+
+  <section class="filters" aria-label="Filters">
+    <label>Search<input id="q" type="search" placeholder="Title, company, keyword" autocomplete="off"></label>
+    <label>Category<select id="cat"><option value="">All categories</option></select></label>
+    <label>Sort by<select id="sort">
+      <option value="best">Best match</option><option value="net">Highest take-home</option><option value="new">Newest</option></select></label>
+    <label>Minimum take-home (R per month)<input id="minnet" type="number" min="0" step="1000" value="0" inputmode="numeric"></label>
+    <label>Rand per dollar<input id="fx" type="number" min="1" step="0.05" value="18" inputmode="decimal"></label>
+    <label>Hours per week (hourly pay)<input id="hpw" type="number" min="1" max="80" step="1" value="30" inputmode="numeric"></label>
+    <div style="grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center">
+      <div class="chips" id="elig" role="group" aria-label="Eligibility"></div>
+      <label class="inline"><input id="nolate" type="checkbox">Hide late-night hours</label>
+      <label class="inline"><input id="hasnet" type="checkbox">Only roles with pay</label>
+      <label class="inline"><input id="norisk" type="checkbox" checked>Hide flagged roles</label>
+    </div>
+  </section>
+
+  <div class="result-line" id="count" aria-live="polite"></div>
+  <section class="grid" id="grid"></section>
+  <div class="empty" id="empty" hidden>No roles match these filters. Widen the eligibility chips or lower the minimum pay.</div>
+
+  <footer>
+    <div id="credits"></div>
+    <div>Eligibility and pay are automated estimates. Always read the full listing. Tax figures use SARS <span id="taxyear"></span> brackets for a resident under 65 and are not tax advice. US federal and state tax is $0 for a non-resident working from South Africa, but you pay SARS and may need provisional tax registration.</div>
+  </footer>
+</main>
+
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const ELIG=['Open','Likely','Unclear'];
+let DATA=null,activeElig=new Set(['Open','Likely']);
+
+function h(tag,attrs,...kids){
+  const e=document.createElement(tag);
+  for(const k in (attrs||{})){
+    const v=attrs[k];
+    if(k==='class')e.className=v;
+    else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);
+    else if(v===true)e.setAttribute(k,'');
+    else if(v!==false&&v!=null)e.setAttribute(k,v);
+  }
+  for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c);}
+  return e;
+}
+const zar=n=>'R '+Math.round(n).toLocaleString('en-US');
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const safeUrl=u=>typeof u==='string'&&/^https:\/\//i.test(u)?u:'';
+
+/* Tax: brackets come from jobs.json so the page and the pipeline always agree. */
+function sarsTax(annual){
+  if(annual<=0)return 0;
+  const br=DATA.meta.tax.brackets;let t=0,prev=0;
+  for(const [cap,rate] of br){
+    const upper=cap==null?annual:Math.min(annual,cap);
+    if(annual>prev)t+=(upper-prev)*rate;
+    if(cap==null||annual<=cap)break;
+    prev=cap;
+  }
+  return Math.max(0,t-DATA.meta.tax.rebate);
+}
+const netMonthly=(usdM,fx)=>{const a=usdM*12*fx;return (a-sarsTax(a))/12;};
+function monthlyUsd(amount,period,hpw){
+  if(period==='hour')return amount*hpw*52/12;
+  if(period==='week')return amount*52/12;
+  if(period==='month')return amount;
+  return amount/12;
+}
+function payFor(job,fx,hpw){
+  const p=job.pay;
+  if(!p||p.currency!=='USD')return null;
+  const lo=monthlyUsd(p.low,p.period,hpw),hi=monthlyUsd(p.high,p.period,hpw);
+  return {usdLo:lo,usdHi:hi,netLo:netMonthly(lo,fx),netHi:netMonthly(hi,fx)};
+}
+function rateText(p){
+  const per={hour:'/hr',week:'/wk',month:'/mo',year:'/yr'}[p.period]||'';
+  const a=Math.round(p.low).toLocaleString('en-US'),b=Math.round(p.high).toLocaleString('en-US');
+  const sym=p.currency==='USD'?'$':p.currency+' ';
+  return p.low===p.high?sym+a+per:sym+a+' to '+b+per;
+}
+
+function render(){
+  const fx=parseFloat($('fx').value)||DATA.meta.fx;
+  const hpw=parseFloat($('hpw').value)||DATA.meta.hours_per_week;
+  const q=$('q').value.trim().toLowerCase();
+  const cat=$('cat').value,minnet=parseFloat($('minnet').value)||0;
+  const items=DATA.jobs.map(j=>({j,pay:payFor(j,fx,hpw)})).filter(({j,pay})=>{
+    if(!activeElig.has(j.eligibility.label))return false;
+    if(cat&&j.category!==cat)return false;
+    if($('nolate').checked&&j.hours&&j.hours.late)return false;
+    if($('hasnet').checked&&!pay)return false;
+    if($('norisk').checked&&j.flags&&j.flags.length)return false;
+    if(minnet>0&&!(pay&&pay.netLo>=minnet))return false;
+    if(q&&!(j.title+' '+j.company+' '+j.snippet+' '+j.category).toLowerCase().includes(q))return false;
+    return true;
+  });
+  const sort=$('sort').value;
+  const rank={Open:0,Likely:1,Unclear:2};
+  items.sort((a,b)=>{
+    if(sort==='net')return ((b.pay&&b.pay.netLo)||-1)-((a.pay&&a.pay.netLo)||-1);
+    if(sort==='new')return (b.j.posted||'').localeCompare(a.j.posted||'');
+    return rank[a.j.eligibility.label]-rank[b.j.eligibility.label]||(b.j.posted||'').localeCompare(a.j.posted||'');
+  });
+  $('count').textContent=items.length+' of '+DATA.jobs.length+' roles shown';
+  $('empty').hidden=items.length>0;
+  $('grid').replaceChildren(...items.map(({j,pay})=>card(j,pay)));
+  renderChips();
+}
+
+function card(j,pay){
+  const url=safeUrl(j.url);
+  const title=url?h('a',{href:url,target:'_blank',rel:'noopener noreferrer'},j.title):j.title;
+  const el=j.eligibility;
+  const hrs=j.hours||{mode:'unspecified'};
+  let hoursText='Not stated',hoursCls='';
+  if(hrs.mode==='fixed'||hrs.mode==='assumed'){
+    hoursText=hrs.sast.replace('-',' to ')+' SAST'+(hrs.mode==='assumed'?' (assumed)':'');
+    hoursCls=hrs.late?'late':'';
+  }else if(hrs.mode==='overlap'||hrs.mode==='flexible')hoursText=hrs.note;
+  const netNode=pay&&pay.netLo>0
+    ?h('div',{class:'net'},pay.netHi>pay.netLo*1.02?zar(pay.netLo)+' to '+zar(pay.netHi):zar(pay.netLo),h('span',{class:'sub'},' /mo'))
+    :h('div',{class:'net none'},j.pay&&j.pay.currency!=='USD'?'Pay in '+j.pay.currency+', not converted':'Pay not listed');
+  const sub=pay?h('div',{class:'sub'},usd(pay.usdLo)+(pay.usdHi>pay.usdLo*1.02?' to '+usd(pay.usdHi):'')+' gross per month, listed '+rateText(j.pay)):null;
+  return h('article',{class:'card'},
+    h('div',{},h('h2',{},title),h('div',{class:'co'},[j.company||'Company not listed','  ·  ',(DATA.meta.sources[j.source]||{}).name||j.source,j.posted?'  ·  '+j.posted:''].join(''))),
+    h('div',{class:'badges'},
+      h('span',{class:'pill el-'+el.label,title:'Eligibility for South Africa'},el.label),
+      h('span',{class:'pill'},j.category),
+      ...(j.flags&&j.flags.length?[h('span',{class:'pill risk'},'Check for scam signs')]:[])),
+    el.evidence?h('p',{class:'quote'},'\u201C'+el.evidence+'\u201D'):null,
+    netNode,sub,
+    h('div',{class:'row'},h('span',{class:'k'},'Your hours'),h('span',{class:hoursCls},hoursText)),
+    h('p',{class:'snip'},j.snippet));
+}
+
+function renderChips(){
+  const counts={};DATA.jobs.forEach(j=>{counts[j.eligibility.label]=(counts[j.eligibility.label]||0)+1;});
+  $('elig').replaceChildren(...ELIG.map(l=>h('button',{class:'chip',type:'button','aria-pressed':String(activeElig.has(l)),
+    onclick:()=>{activeElig.has(l)?activeElig.delete(l):activeElig.add(l);render();}},l+' '+(counts[l]||0))));
+}
+
+function start(data){
+  DATA=data;
+  const m=data.meta;
+  $('fx').value=m.fx;$('hpw').value=m.hours_per_week;
+  $('taxyear').textContent=m.tax.year;
+  const cats=[...new Set(data.jobs.map(j=>j.category))].sort();
+  $('cat').append(...cats.map(c=>h('option',{value:c},c)));
+  if(m.sample){
+    $('banner').className='banner';$('banner').hidden=false;
+    $('banner').textContent='Sample data. These fictional listings show the layout. The nightly run replaces them with real roles.';
+  }
+  const when=m.generated_at?new Date(m.generated_at).toLocaleString('en-ZA',{dateStyle:'medium',timeStyle:'short'}):'';
+  const tiles=[['Open',m.counts.Open,'say South Africa is welcome'],['Likely',m.counts.Likely,'no limit, contractor signs'],
+    ['Unclear',m.counts.Unclear,'check the listing'],['Screened out',m.counts.Excluded,'US or region only'],['Updated',when,'US$1 = R'+m.fx]];
+  $('strip').replaceChildren(...tiles.map(([k,v,s])=>h('div',{class:'tile'},h('div',{class:'k'},k),
+    h('div',{class:'v',style:k==='Updated'?'font-size:15px;padding:6px 0':null},String(v)),h('div',{class:'s'},s))));
+  $('credits').replaceChildren('Listings from: ',...Object.values(m.sources).flatMap((s,i)=>{
+    const u=safeUrl(s.url);
+    return [i?', ':'',u?h('a',{href:u,target:'_blank',rel:'noopener noreferrer'},s.name):s.name];
+  }),'. Each card links to the original listing.');
+  ['q','cat','sort','minnet','fx','hpw','nolate','hasnet','norisk'].forEach(id=>{
+    $(id).addEventListener('input',render);$(id).addEventListener('change',render);
+  });
+  render();
+}
+
+function fail(msg){
+  $('banner').className='banner bad';$('banner').hidden=false;$('banner').textContent=msg;
+}
+
+(async()=>{
+  try{
+    const r=await fetch('jobs.json',{cache:'no-cache'});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    start(await r.json());
+  }catch(e){
+    fail('Could not load jobs.json. Serve this folder with a web server, for example: python -m http.server -d docs. Opening the file directly from disk does not work.');
+  }
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

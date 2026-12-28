@@ -1,0 +1,319 @@
+{
+ "meta": {
+  "generated_at": "2026-12-27T20:35:43+00:00",
+  "sample": true,
+  "fx": 18.0,
+  "hours_per_week": 30.0,
+  "tax": {
+   "year": "2025/26",
+   "rebate": 17235,
+   "brackets": [
+    [
+     237100,
+     0.18
+    ],
+    [
+     370500,
+     0.26
+    ],
+    [
+     512800,
+     0.31
+    ],
+    [
+     673000,
+     0.36
+    ],
+    [
+     857900,
+     0.39
+    ],
+    [
+     1817000,
+     0.41
+    ],
+    [
+     null,
+     0.45
+    ]
+   ]
+  },
+  "counts": {
+   "Open": 4,
+   "Likely": 2,
+   "Unclear": 1,
+   "Excluded": 3
+  },
+  "screened": 10,
+  "sources": {
+   "remotive": {
+    "name": "Remotive",
+    "url": "https://remotive.com",
+    "listings": 4
+   },
+   "remoteok": {
+    "name": "Remote OK",
+    "url": "https://remoteok.com",
+    "listings": 2
+   },
+   "wwr": {
+    "name": "We Work Remotely",
+    "url": "https://weworkremotely.com",
+    "listings": 2
+   },
+   "himalayas": {
+    "name": "Himalayas",
+    "url": "https://himalayas.app",
+    "listings": 2
+   }
+  },
+  "llm": {
+   "used": false,
+   "calls": 0,
+   "errors": 0,
+   "model": null
+  }
+ },
+ "jobs": [
+  {
+   "id": "sample:2",
+   "source": "remotive",
+   "title": "Customer Support Agent",
+   "company": "Sample Desk Co (fictional)",
+   "url": "https://example.com/jobs/2",
+   "category": "Customer support",
+   "posted": "2026-12-21",
+   "location": "Africa",
+   "snippet": "Answer customers by chat and email. Hours: 9am-5pm EST. We hire in South Africa, Kenya and Nigeria. $1,200 - $1,600 per month.",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Africa",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "fixed",
+    "tz": "EST",
+    "note": "9am-5pm EST converted",
+    "local": "09:00-17:00",
+    "sast": "16:00-00:00",
+    "late": true
+   },
+   "pay": {
+    "low": 1200.0,
+    "high": 1600.0,
+    "period": "month",
+    "currency": "USD",
+    "usd_month_low": 1200,
+    "usd_month_high": 1600,
+    "net_zar_low": 19001,
+    "net_zar_high": 24329
+   },
+   "flags": []
+  },
+  {
+   "id": "sample:1",
+   "source": "remotive",
+   "title": "AI Annotation Specialist",
+   "company": "Sample Labs (fictional)",
+   "url": "https://example.com/jobs/1",
+   "category": "AI training",
+   "posted": "2026-12-20",
+   "location": "Worldwide",
+   "snippet": "Label and review model outputs. Independent contractor, flexible hours. Pay is $25-35/hour. Open to candidates worldwide.",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": {
+    "low": 25.0,
+    "high": 35.0,
+    "period": "hour",
+    "currency": "USD",
+    "usd_month_low": 3250,
+    "usd_month_high": 4550,
+    "net_zar_low": 44065,
+    "net_zar_high": 58131
+   },
+   "flags": []
+  },
+  {
+   "id": "sample:7",
+   "source": "himalayas",
+   "title": "Legal Expert, AI Trainer",
+   "company": "Sample Data Co (fictional)",
+   "url": "https://example.com/jobs/7",
+   "category": "Expert evaluation",
+   "posted": "2026-12-16",
+   "location": "Worldwide",
+   "snippet": "Review AI answers on competition law. JD or equivalent needed. Contract role, remote from anywhere in the world. $80-130/hour.",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 80.0,
+    "high": 130.0,
+    "period": "hour",
+    "currency": "USD",
+    "usd_month_low": 10400,
+    "usd_month_high": 16900,
+    "net_zar_low": 118826,
+    "net_zar_high": 183176
+   },
+   "flags": []
+  },
+  {
+   "id": "sample:9",
+   "source": "remoteok",
+   "title": "Data Entry Clerk",
+   "company": "Sample Quick Cash (fictional)",
+   "url": "https://example.com/jobs/9",
+   "category": "Other",
+   "posted": "2026-12-14",
+   "location": "Worldwide",
+   "snippet": "No experience needed. Earn $500 per day. You must buy your own equipment from our supplier and pay a registration fee. Contact us on Telegram.",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 500.0,
+    "high": 500.0,
+    "period": "month",
+    "currency": "USD",
+    "usd_month_low": 500,
+    "usd_month_high": 500,
+    "net_zar_low": 8816,
+    "net_zar_high": 8816
+   },
+   "flags": [
+    "must buy your own equipment from our supplier and pay a registration fee. Contact us on Telegram.",
+    "No experience needed. Earn $500 per day. You must buy your own equipment from our supplier and pay a registration fee. Contact us on",
+    "from our supplier and pay a registration fee. Contact us on Telegram."
+   ]
+  },
+  {
+   "id": "sample:3",
+   "source": "remoteok",
+   "title": "Senior Backend Engineer",
+   "company": "Sample Cloud Inc (fictional)",
+   "url": "https://example.com/jobs/3",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-19",
+   "location": "",
+   "snippet": "Build APIs in Python. We are a global team and pay contractors by invoice. At least 4 hours of overlap with the US Pacific team.",
+   "eligibility": {
+    "label": "Likely",
+    "evidence": "Backend Engineer. Build APIs in Python. We are a global team and pay contractors by invoice. At least 4 hours of overlap",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "overlap",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "4 hours of overlap with the team"
+   },
+   "pay": {
+    "low": 90000,
+    "high": 130000,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 7500,
+    "usd_month_high": 10833,
+    "net_zar_low": 89460,
+    "net_zar_high": 123116
+   },
+   "flags": []
+  },
+  {
+   "id": "sample:10",
+   "source": "remotive",
+   "title": "QA Tester",
+   "company": "Sample Apps (fictional)",
+   "url": "https://example.com/jobs/10",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-13",
+   "location": "Remote",
+   "snippet": "Test mobile apps before release. Core hours 10am-6pm CET. Contractor agreement. EMEA candidates preferred. EUR 2,000 per month.",
+   "eligibility": {
+    "label": "Likely",
+    "evidence": "Core hours 10am-6pm CET. Contractor agreement. EMEA candidates preferred. EUR 2,000 per month.",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "fixed",
+    "tz": "CET",
+    "note": "10am-6pm CET converted",
+    "local": "10:00-18:00",
+    "sast": "11:00-19:00",
+    "late": false
+   },
+   "pay": {
+    "low": 2000.0,
+    "high": 2000.0,
+    "period": "month",
+    "currency": "EUR",
+    "usd_month_low": null,
+    "usd_month_high": null,
+    "net_zar_low": null,
+    "net_zar_high": null
+   },
+   "flags": []
+  },
+  {
+   "id": "sample:6",
+   "source": "himalayas",
+   "title": "Content Writer",
+   "company": "Sample Media (fictional)",
+   "url": "https://example.com/jobs/6",
+   "category": "Content / transcription",
+   "posted": "2026-12-22",
+   "location": "",
+   "snippet": "Write weekly articles for our blog. Work on your own schedule. Paid per article.",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  }
+ ]
+}
