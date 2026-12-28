@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T09:34:33+00:00",
+  "generated_at": "2026-12-28T09:38:24+00:00",
   "sample": false,
   "fx": 17.74,
   "hours_per_week": 30.0,
@@ -41,8 +41,8 @@
   "counts": {
    "Open": 46,
    "Likely": 4,
-   "Unclear": 14,
-   "Excluded": 213
+   "Unclear": 12,
+   "Excluded": 215
   },
   "screened": 277,
   "sources": {
@@ -207,10 +207,10 @@
     "high": 28000.0,
     "period": "year",
     "currency": "ZAR",
-    "usd_month_low": null,
-    "usd_month_high": null,
-    "net_zar_low": null,
-    "net_zar_high": null
+    "usd_month_low": 103,
+    "usd_month_high": 131,
+    "net_zar_low": 1833,
+    "net_zar_high": 2333
    },
    "flags": []
   },
@@ -1548,41 +1548,6 @@
    "flags": []
   },
   {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "wwr",
-   "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
-   "company": "Working Solutions",
-   "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "category": "Customer support",
-   "posted": "2026-12-17",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Texas URL: https://jobs.workingsolutions.com/ Responsibilities No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. You will assist customers via various suppor...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "Location: Anywhere in the World | Intuit TurboTax, Customer Support Representative (US-REMOTE). Headquarters: Texas URL:",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "fixed",
-    "tz": "CST",
-    "note": "7am to 11pm CST converted",
-    "local": "07:00-23:00",
-    "sast": "15:00-07:00",
-    "late": true
-   },
-   "pay": {
-    "low": 20.0,
-    "high": 20.0,
-    "period": "hour",
-    "currency": "USD",
-    "usd_month_low": 2600,
-    "usd_month_high": 2600,
-    "net_zar_low": 36224,
-    "net_zar_high": 36224
-   },
-   "flags": []
-  },
-  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
    "title": "Enterprise Account Executive",
@@ -1595,32 +1560,6 @@
    "eligibility": {
     "label": "Unclear",
     "evidence": "Location: Anywhere in the World | contributions towards healthcare expenses for US-based employees. Diversity Our company culture promotes and",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "wwr",
-   "title": "Staff Software Engineer (TS/SCI)",
-   "company": "Okta",
-   "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "category": "Tech / QA / dev",
-   "posted": "2026-12-12",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Maryland Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless d...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "Location: Anywhere in the World | Must be a U.S. Citizen. Candidate must possess an active clearance or have the ability to obtain and maintain a high-level",
     "method": "rules"
    },
    "hours": {
@@ -1659,13 +1598,13 @@
    },
    "pay": {
     "low": 52000.0,
-    "high": 353000.0,
+    "high": 52000.0,
     "period": "year",
     "currency": "USD",
     "usd_month_low": 4333,
-    "usd_month_high": 29417,
+    "usd_month_high": 4333,
     "net_zar_low": 55176,
-    "net_zar_high": 302953
+    "net_zar_high": 55176
    },
    "flags": []
   },
