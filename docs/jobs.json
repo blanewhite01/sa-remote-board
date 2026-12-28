@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T09:26:27+00:00",
+  "generated_at": "2026-12-28T09:34:33+00:00",
   "sample": false,
   "fx": 17.74,
   "hours_per_week": 30.0,
@@ -39,12 +39,12 @@
    ]
   },
   "counts": {
-   "Open": 48,
+   "Open": 46,
    "Likely": 4,
-   "Unclear": 23,
-   "Excluded": 133
+   "Unclear": 14,
+   "Excluded": 213
   },
-  "screened": 208,
+  "screened": 277,
   "sources": {
    "remotive": {
     "name": "Remotive",
@@ -64,7 +64,7 @@
    "himalayas": {
     "name": "Himalayas",
     "url": "https://himalayas.app",
-    "listings": 20
+    "listings": 100
    }
   },
   "llm": {
@@ -109,11 +109,11 @@
    "url": "https://himalayas.app/companies/mercor/jobs/biophysics-researcher-fully-remote-up-to-110-hr-7671978670?utm_source=api",
    "category": "Other",
    "posted": "2026-12-28",
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Boliv",
    "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Stochastic Biophysics Ph...",
    "eligibility": {
     "label": "Open",
-    "evidence": "Location: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+    "evidence": "Location: Albania, Algeria, Angola, Antigua and Barbuda, Argentina,...",
     "method": "rules"
    },
    "hours": {
@@ -124,16 +124,120 @@
     "late": false,
     "note": "Flexible or asynchronous hours"
    },
-   "pay": {
-    "low": 80.0,
-    "high": 110.0,
-    "period": "year",
-    "currency": "USD",
-    "usd_month_low": 7,
-    "usd_month_high": 9,
-    "net_zar_low": 118,
-    "net_zar_high": 163
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/sales-team-leader",
+   "source": "himalayas",
+   "title": "Sales Team leader",
+   "company": "Veolia",
+   "url": "https://himalayas.app/companies/veolia/jobs/sales-team-leader?utm_source=api",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-28",
+   "location": "South Africa",
+   "snippet": "Develop and execute sales strategies to expand market share and revenue within the Sub Sahara region. Identify key growth sectors within the region to position Veolia Technologies & Products (T&P) during the early selling cycle. Achieving and exceeding ongoing sales, growth and p...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: South Africa",
+    "method": "rules"
    },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/2u/jobs/product-support-specialist-i",
+   "source": "himalayas",
+   "title": "Product Support Specialist I",
+   "company": "2U",
+   "url": "https://himalayas.app/companies/2u/jobs/product-support-specialist-i?utm_source=api",
+   "category": "Customer support",
+   "posted": "2026-12-28",
+   "location": "South Africa",
+   "snippet": "At 2U , we are all in on purpose. We are motivated by our mission – to make learning limitless– and connected by our shared passion to deliver world-class higher education at scale. As the parent company of edX, a leading online learning platform, 2U powers thousands of higher ed...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: South Africa",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mediboost/jobs/appointment-setter-b2b",
+   "source": "himalayas",
+   "title": "Appointment Setter (B2B)",
+   "company": "Mediboost",
+   "url": "https://himalayas.app/companies/mediboost/jobs/appointment-setter-b2b?utm_source=api",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-28",
+   "location": "South Africa",
+   "snippet": "Appointment Setter (B2B) – South Africa, 100% Remote Monthly Salary: Up to 28,000/month depending on skills and assessment About Mediboost : At Mediboost , our vision is to unleash the potential and vision of dentists, doctors, and specialists by empowering them to achieve hyper-...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: South Africa",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 22000.0,
+    "high": 28000.0,
+    "period": "year",
+    "currency": "ZAR",
+    "usd_month_low": null,
+    "usd_month_high": null,
+    "net_zar_low": null,
+    "net_zar_high": null
+   },
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/exclusively-remote/jobs/clinical-trial-operations-lead",
+   "source": "himalayas",
+   "title": "Clinical Trial Operations Lead",
+   "company": "Exclusively Remote",
+   "url": "https://himalayas.app/companies/exclusively-remote/jobs/clinical-trial-operations-lead?utm_source=api",
+   "category": "Other",
+   "posted": "2026-12-28",
+   "location": "South Africa",
+   "snippet": "Clinical Trial Operations Lead Location: South Africa (Remote USA Hours) Position Type: Full-Time Position Overview We are seeking a highly motivated, entrepreneurial and experienced Clinical Trial Operations Lead to establish and lead clinical trial operations in South Africa. T...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: South Africa",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
    "flags": []
   },
   {
@@ -184,41 +288,6 @@
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Worldwide",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": {
-    "low": 2.5,
-    "high": 22.7,
-    "period": "year",
-    "currency": "USD",
-    "usd_month_low": 0,
-    "usd_month_high": 2,
-    "net_zar_low": 4,
-    "net_zar_high": 34
-   },
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139530",
-   "source": "remoteok",
-   "title": "Full Stack Software Engineer",
-   "company": "SkyCell AG",
-   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-   "category": "Tech / QA / dev",
-   "posted": "2026-12-26",
-   "location": "",
-   "snippet": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely arou...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware,",
     "method": "rules"
    },
    "hours": {
@@ -413,13 +482,13 @@
    },
    "pay": {
     "low": 55.0,
-    "high": 100.0,
+    "high": 125.0,
     "period": "hour",
     "currency": "USD",
     "usd_month_low": 7150,
-    "usd_month_high": 13000,
+    "usd_month_high": 16250,
     "net_zar_low": 84664,
-    "net_zar_high": 142738
+    "net_zar_high": 174455
    },
    "flags": []
   },
@@ -461,7 +530,7 @@
    "snippet": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on you...",
    "eligibility": {
     "label": "Open",
-    "evidence": "Location: USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+    "evidence": "Location: USA, Canada, South Africa, Morocco, Europe, APAC, Latin A...",
     "method": "rules"
    },
    "hours": {
@@ -525,49 +594,14 @@
     "note": "No hours stated"
    },
    "pay": {
-    "low": 19904.0,
-    "high": 80212.0,
+    "low": 3000.0,
+    "high": 10000.0,
     "period": "month",
     "currency": "USD",
-    "usd_month_low": 19904,
-    "usd_month_high": 80212,
-    "net_zar_low": 210116,
-    "net_zar_high": 798681
-   },
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "wwr",
-   "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
-   "company": "Working Solutions",
-   "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "category": "Customer support",
-   "posted": "2026-12-17",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Texas URL: https://jobs.workingsolutions.com/ Responsibilities No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. You will assist customers via various suppor...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "fixed",
-    "tz": "CST",
-    "note": "7am to 11pm CST converted",
-    "local": "07:00-23:00",
-    "sast": "15:00-07:00",
-    "late": true
-   },
-   "pay": {
-    "low": 0.3,
-    "high": 0.31,
-    "period": "hour",
-    "currency": "USD",
-    "usd_month_low": 39,
-    "usd_month_high": 40,
-    "net_zar_low": 692,
-    "net_zar_high": 715
+    "usd_month_low": 3000,
+    "usd_month_high": 10000,
+    "net_zar_low": 40766,
+    "net_zar_high": 113460
    },
    "flags": []
   },
@@ -832,32 +866,6 @@
    "flags": []
   },
   {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "wwr",
-   "title": "Lifecycle CRM Lead EU",
-   "company": "Bybit",
-   "url": "https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "category": "Other",
-   "posted": "2026-12-11",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first m...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
    "source": "wwr",
    "title": "Senior Software Engineer, Core Service Interfaces",
@@ -919,32 +927,6 @@
    "posted": "2026-12-10",
    "location": "Anywhere in the World",
    "snippet": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver excep...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "wwr",
-   "title": "VIP Lead, Northeast Asia",
-   "company": "OKX",
-   "url": "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "category": "Other",
-   "posted": "2026-12-10",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and...",
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Anywhere in the World",
@@ -1049,84 +1031,6 @@
    "flags": []
   },
   {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "source": "wwr",
-   "title": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
-   "company": "Maverick Trading",
-   "url": "https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "category": "Finance / billing",
-   "posted": "2026-12-08",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Salt Lake City, UT, USA URL: http://mavericktrading.com Since 1997, Maverick has funded and coached traders, and our coaches and staff are traders themselves. We know the drawdowns, the discipline and the doubt because we've lived them. Here you'll get coaching from...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "source": "wwr",
-   "title": "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)",
-   "company": "Maverick Currencies",
-   "url": "https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "category": "Finance / billing",
-   "posted": "2026-12-08",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Salt Lake City, Utah, USA URL: https://maverickcurrencies.com Since 1997, Maverick has funded and coached traders, and our coaches and staff are traders themselves. We know the drawdowns, the discipline and the doubt because we've lived them. Here you'll get coachin...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "wwr",
-   "title": "Assistant VIP Relationship Manager - Western Europe",
-   "company": "OKX",
-   "url": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "category": "Other",
-   "posted": "2026-12-08",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Netherlands (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and de...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
    "id": "remotive:2091045",
    "source": "remotive",
    "title": "Tier III Service Desk Engineer",
@@ -1139,32 +1043,6 @@
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Worldwide",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "wwr",
-   "title": "VIP Relationship Manager, Northeast Asia",
-   "company": "OKX",
-   "url": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "category": "Other",
-   "posted": "2026-12-07",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
     "method": "rules"
    },
    "hours": {
@@ -1414,6 +1292,62 @@
    "flags": []
   },
   {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
+   "company": "Maverick Trading",
+   "url": "https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2026-12-08",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Salt Lake City, UT, USA URL: http://mavericktrading.com Since 1997, Maverick has funded and coached traders, and our coaches and staff are traders themselves. We know the drawdowns, the discipline and the doubt because we've lived them. Here you'll get coaching from...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": [
+    "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share). Headquarters: Salt Lake"
+   ]
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)",
+   "company": "Maverick Currencies",
+   "url": "https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2026-12-08",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Salt Lake City, Utah, USA URL: https://maverickcurrencies.com Since 1997, Maverick has funded and coached traders, and our coaches and staff are traders themselves. We know the drawdowns, the discipline and the doubt because we've lived them. Here you'll get coachin...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": [
+    "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share). Headquarters: Salt Lake"
+   ]
+  },
+  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
    "source": "wwr",
    "title": "Staff Product Designer, AI Automations and Events",
@@ -1527,96 +1461,18 @@
    "flags": []
   },
   {
-   "id": "remoteok:1139533",
+   "id": "remoteok:1139530",
    "source": "remoteok",
-   "title": "Senior Marketing Orchestration Manager",
-   "company": "Ping Identity",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
    "category": "Tech / QA / dev",
    "posted": "2026-12-26",
-   "location": "US Only",
-   "snippet": "About Ping Identity:Â At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't...",
+   "location": "",
+   "snippet": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely arou...",
    "eligibility": {
     "label": "Unclear",
-    "evidence": "We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping | Location: US Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139529",
-   "source": "remoteok",
-   "title": "Program Manager, Customer Data & AI Enablement",
-   "company": "Thomson Reuters",
-   "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
-   "category": "Tech / QA / dev",
-   "posted": "2026-12-25",
-   "location": "Canada Only",
-   "snippet": "Job Description: The Program Manager, Customer Data & AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to enhance customer experience and drive business growth. Key Responsibilities: Progra...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: Canada Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "source": "wwr",
-   "title": "Technical Trainer",
-   "company": "Ping Identity",
-   "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Tech / QA / dev",
-   "posted": "2026-12-25",
-   "location": "USA Only",
-   "snippet": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping | Location: USA Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139507",
-   "source": "remoteok",
-   "title": "CUDA Python Technical Product Manager",
-   "company": "NVIDIA",
-   "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
-   "category": "Other",
-   "posted": "2026-12-24",
-   "location": "US Only",
-   "snippet": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus o...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "GPU programming for millions of developers worldwide. What youâll be doing: Drive the CUDA distribution | Location: US Only",
+    "evidence": "",
     "method": "rules"
    },
    "hours": {
@@ -1656,73 +1512,12 @@
    "pay": {
     "low": 1500.0,
     "high": 2500.0,
-    "period": "hour",
-    "currency": "EUR",
-    "usd_month_low": null,
-    "usd_month_high": null,
-    "net_zar_low": null,
-    "net_zar_high": null
-   },
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139472",
-   "source": "remoteok",
-   "title": "Market Unit Leader - Insurance",
-   "company": "WNS Global Services",
-   "url": "https://remoteOK.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472",
-   "category": "Other",
-   "posted": "2026-12-23",
-   "location": "UK Only",
-   "snippet": "Company Description About Capgemini Intelligent Business Operations (IBO) Transforming Business Operations. Powered by AI. Driven by Innovation. Capgemini's Intelligent Business Operations (IBO) is a newly established Global Business Line that brings together the complementary st...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "ambition to make AI real for businesses worldwide. As organisations increasingly move from AI | Location: UK Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139468",
-   "source": "remoteok",
-   "title": "Work from Home CSR Needed Urgently $6k Monthly",
-   "company": "LaBottega USA",
-   "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
-   "category": "Virtual assistant",
-   "posted": "2026-12-23",
-   "location": "",
-   "snippet": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The t...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "assumed",
-    "tz": "PT",
-    "note": "PT mentioned, assuming 9am to 5pm",
-    "local": "09:00-17:00",
-    "sast": "19:00-03:00",
-    "late": true
-   },
-   "pay": {
-    "low": 200000.0,
-    "high": 240000.0,
-    "period": "year",
+    "period": "month",
     "currency": "USD",
-    "usd_month_low": 16667,
-    "usd_month_high": 20000,
-    "net_zar_low": 178522,
-    "net_zar_high": 211053
+    "usd_month_low": 1500,
+    "usd_month_high": 2500,
+    "net_zar_low": 22713,
+    "net_zar_high": 35088
    },
    "flags": []
   },
@@ -1753,281 +1548,38 @@
    "flags": []
   },
   {
-   "id": "remoteok:1139462",
-   "source": "remoteok",
-   "title": "Head of CX Sales, APAC",
-   "company": "Zoom",
-   "url": "https://remoteOK.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
-   "category": "Sales / lead gen",
-   "posted": "2026-12-23",
-   "location": "Oceania",
-   "snippet": "What you can expect As Head of CX Sales, APAC, you will shape regional growth for Zoomâs customer experience portfolio by building a focused sales strategy and turning it into measurable market impact. You will hire, develop, and lead a team of CX Sales Specialists while partne...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "the team passionately engages with clients worldwide. Through strategic partnerships and a customer-centric | Location: Oceania",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139450",
-   "source": "remoteok",
-   "title": "Principal Software Engineer Cloud Networking",
-   "company": "Vultr",
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-   "category": "Tech / QA / dev",
-   "posted": "2026-12-23",
-   "location": "US Only",
-   "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "and actual network state converged across a worldwide fleet. This is a highly visible, hands-on technical | Location: US Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": {
-    "low": 3.5,
-    "high": 2024.0,
-    "period": "month",
-    "currency": "USD",
-    "usd_month_low": 4,
-    "usd_month_high": 2024,
-    "net_zar_low": 62,
-    "net_zar_high": 29342
-   },
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139449",
-   "source": "remoteok",
-   "title": "Fraud Ops Analyst",
-   "company": "Sardine",
-   "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
-   "category": "Other",
-   "posted": "2026-12-23",
-   "location": "US Only",
-   "snippet": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is s...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward | Location: US Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": {
-    "low": 95000.0,
-    "high": 120000.0,
-    "period": "year",
-    "currency": "USD",
-    "usd_month_low": 7917,
-    "usd_month_high": 10000,
-    "net_zar_low": 92690,
-    "net_zar_high": 113460
-   },
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "source": "wwr",
-   "title": "Staff Product Manager, Compliance",
-   "company": "ClickHouse",
-   "url": "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "category": "Other",
-   "posted": "2026-12-23",
-   "location": "USA Only",
-   "snippet": "Headquarters: United States We’re on a mission to transform how companies use data. Come be a part of our journey! This role sits at the intersection of product management, security engineering, compliance, legal, and cloud infrastructure. You will drive hands-on execution and te...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "capabilities that support regulated industries worldwide. Execute the technical requirements for sovereign cloud | Location: USA Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139434",
-   "source": "remoteok",
-   "title": "Renewal Specialist - Europe",
-   "company": "Graylog",
-   "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-europe-graylog-1139434",
-   "category": "Sales / lead gen",
-   "posted": "2026-12-22",
-   "location": "UK Only",
-   "snippet": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "London, or Houston, or from a home office anywhere in the world. Prefer the office? Go for it. Want to hot-desk now and | Location: UK Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139432",
-   "source": "remoteok",
-   "title": "Renewal Specialist - North America",
-   "company": "Graylog",
-   "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
-   "category": "Sales / lead gen",
-   "posted": "2026-12-22",
-   "location": "US Only",
-   "snippet": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "London, or Houston, or from a home office anywhere in the world. Prefer the office? Go for it. Want to hot-desk now and | Location: US Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139431",
-   "source": "remoteok",
-   "title": "Audit/Accounting AI Solutions Specialist",
-   "company": "Thomson Reuters",
-   "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
-   "category": "Finance / billing",
-   "posted": "2026-12-22",
-   "location": "US Only",
-   "snippet": "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors and accountants to translate their subject matter expertise into our fiduciary...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: US Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remoteok:1139421",
-   "source": "remoteok",
-   "title": "Manager, AI Implementation (Firm Library & Integrations)",
-   "company": "Thomson Reuters",
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
-   "category": "Other",
-   "posted": "2026-12-22",
-   "location": "US Only",
-   "snippet": "Job Description The Manager, AI Implementation (Firm Library & Integrations) is the technical owner of how law firms connect their own documents to Noetica. This person leads Firm Library deployments on iManage Cloud, from self-serve Turnkey setups to earlier managed integrations...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: US Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "source": "wwr",
-   "title": "Tax Advisory AI Solutions Specialist",
-   "company": "Thomson Reuters",
-   "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "category": "Other",
-   "posted": "2026-12-22",
-   "location": "USA Only",
-   "snippet": "Headquarters: United States of America, Eagan, Minnesota Tax Advisory AI Solutions Specialist Job Description: Our mission is to transform the tax advisory profession and support our customers' success year-round, equipping them to be strategic business partners to their clients....",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: USA Only",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "source": "wwr",
-   "title": "Mortgage Originator - Team Leader - Remote",
-   "company": "Mortgage and Beyond",
-   "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "category": "Finance / billing",
+   "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
+   "company": "Working Solutions",
+   "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "category": "Customer support",
    "posted": "2026-12-17",
-   "location": "USA Only",
-   "snippet": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers...",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Texas URL: https://jobs.workingsolutions.com/ Responsibilities No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. You will assist customers via various suppor...",
    "eligibility": {
     "label": "Unclear",
-    "evidence": "your time with clients instead of paperwork. Work from anywhere. This is a remote position. Build your business on your own | Location: USA Only",
+    "evidence": "Location: Anywhere in the World | Intuit TurboTax, Customer Support Representative (US-REMOTE). Headquarters: Texas URL:",
     "method": "rules"
    },
    "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
+    "mode": "fixed",
+    "tz": "CST",
+    "note": "7am to 11pm CST converted",
+    "local": "07:00-23:00",
+    "sast": "15:00-07:00",
+    "late": true
    },
-   "pay": null,
+   "pay": {
+    "low": 20.0,
+    "high": 20.0,
+    "period": "hour",
+    "currency": "USD",
+    "usd_month_low": 2600,
+    "usd_month_high": 2600,
+    "net_zar_low": 36224,
+    "net_zar_high": 36224
+   },
    "flags": []
   },
   {
@@ -2118,6 +1670,110 @@
    "flags": []
   },
   {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Lifecycle CRM Lead EU",
+   "company": "Bybit",
+   "url": "https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-11",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first m...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | Title: Lifecycle CRM Lead EU",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "VIP Lead, Northeast Asia",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-10",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | Title: VIP Lead, Northeast Asia",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Assistant VIP Relationship Manager - Western Europe",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-08",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Netherlands (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and de...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | Title: Assistant VIP Relationship Manager - Western Europe",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "VIP Relationship Manager, Northeast Asia",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-07",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | Title: VIP Relationship Manager, Northeast Asia",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
    "source": "wwr",
    "title": "Senior Frontend Software Engineer, Consumer Engineering",
@@ -2168,6 +1824,43 @@
    },
    "pay": null,
    "flags": []
+  },
+  {
+   "id": "remoteok:1139468",
+   "source": "remoteok",
+   "title": "Work from Home CSR Needed Urgently $6k Monthly",
+   "company": "LaBottega USA",
+   "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+   "category": "Virtual assistant",
+   "posted": "2026-12-23",
+   "location": "",
+   "snippet": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The t...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "PT",
+    "note": "PT mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "19:00-03:00",
+    "late": true
+   },
+   "pay": {
+    "low": 200000.0,
+    "high": 240000.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 16667,
+    "usd_month_high": 20000,
+    "net_zar_low": 178522,
+    "net_zar_high": 211053
+   },
+   "flags": [
+    "Work from Home CSR Needed Urgently $6k Monthly. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING"
+   ]
   }
  ]
 }
