@@ -46,21 +46,25 @@ def parse_salary_text(text: str) -> Optional[dict]:
     elif "£" in text or "gbp" in lowered:
         currency = "GBP"
 
-    values = []
+    values, ks = [], []
     for m in _NUM.finditer(text):
         raw = m.group("num").replace(",", "")
         try:
             val = float(raw)
         except ValueError:
             continue
-        if m.group("k"):
+        has_k = bool(m.group("k"))
+        if has_k:
             val *= 1000
         # Ignore bare small numbers with no currency or k marker (years, counts).
-        if not m.group("cur") and not m.group("k") and val < 1000 and "hour" not in lowered and "/hr" not in lowered:
+        if not m.group("cur") and not has_k and val < 1000 and "hour" not in lowered and "/hr" not in lowered:
             continue
         values.append(val)
+        ks.append(has_k)
     if not values:
         return None
+    if len(values) >= 2 and ks[1] and not ks[0] and values[0] < 1000:
+        values[0] *= 1000  # "$80-110k" means 80k to 110k
     low, high = min(values[:2]), max(values[:2])
 
     if re.search(r"hour|/\s?hr|\bhr\b|per hr", lowered):
@@ -78,6 +82,55 @@ def parse_salary_text(text: str) -> Optional[dict]:
     else:
         period = "year"
     return {"low": low, "high": high, "period": period, "currency": currency}
+
+
+_PHRASE = re.compile(
+    r"(?P<a>[$€£]\s?\d[\d,]*(?:\.\d+)?\s?[kK]?)"
+    r"(?:\s?(?:-|–|—|to)\s?(?P<b>[$€£]?\s?\d[\d,]*(?:\.\d+)?\s?[kK]?))?"
+    r"\s?(?:USD|EUR|GBP)?\s?"
+    r"(?P<per>/\s?(?:hr|hour|h|yr|year|mo|month)\b|per\s+(?:hour|year|month|annum)\b|an\s+hour\b|a\s+year\b|a\s+month\b"
+    r"|annually\b|hourly\b|monthly\b|yearly\b)",
+    re.I,
+)
+
+
+def _amount(token: str) -> float:
+    t = token.strip()
+    mult = 1000 if t.lower().endswith("k") else 1
+    digits = re.sub(r"[^\d.]", "", t)
+    return float(digits) * mult if digits else 0.0
+
+
+def parse_pay_phrase(text: str) -> Optional[dict]:
+    """Strict parser for free text. Needs a currency symbol and a period word next to the amount,
+    so addresses, zip codes and revenue figures are not read as pay."""
+    m = _PHRASE.search(text or "")
+    if not m:
+        return None
+    a, b = _amount(m.group("a")), (_amount(m.group("b")) if m.group("b") else 0.0)
+    if b and m.group("b").strip().lower().endswith("k") and not m.group("a").strip().lower().endswith("k") and a < 1000:
+        a *= 1000
+    per = m.group("per").lower()
+    if re.search(r"hour|hr|/\s?h\b", per):
+        period = "hour"
+    elif re.search(r"month|mo\b", per):
+        period = "month"
+    else:
+        period = "year"
+    sym = m.group("a").strip()[0]
+    currency = {"$": "USD", "€": "EUR", "£": "GBP"}.get(sym, "USD")
+    return {"low": min(a, b or a), "high": max(a, b or a), "period": period, "currency": currency}
+
+
+BOUNDS = {"hour": (5, 600), "week": (100, 15_000), "month": (300, 80_000), "year": (5_000, 1_000_000)}
+
+
+def plausible(p: Optional[dict]) -> bool:
+    """Reject parser noise such as $0.30 an hour or $80 a year."""
+    if not p:
+        return False
+    lo, hi = BOUNDS.get(p.get("period"), (0, 0))
+    return lo <= p["low"] and p["high"] <= hi
 
 
 def from_numbers(low, high, currency="USD", period="year") -> Optional[dict]:
@@ -108,7 +161,7 @@ def monthly_usd(amount: float, period: str, hours_per_week: float) -> float:
 
 def enrich(pay: Optional[dict], fx: float, hours_per_week: float) -> Optional[dict]:
     """Add USD per month and net rand per month to a pay dict. Returns None if pay is unusable."""
-    if not pay:
+    if not pay or not plausible(pay):
         return None
     out = dict(pay)
     if pay.get("currency") != "USD":

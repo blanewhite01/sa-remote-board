@@ -49,6 +49,58 @@ class EligibilityTests(unittest.TestCase):
         self.assertFalse(eligibility.scam_flags("Clerk", "Process invoices."))
 
 
+class RegressionFromLiveRun(unittest.TestCase):
+    """Cases taken from the first live run, where the rules were too generous."""
+
+    def label(self, title, text, loc=""):
+        return eligibility.classify(title, text, loc).label
+
+    def test_region_in_title_conflicts_with_open_location(self):
+        self.assertEqual(self.label("Lifecycle CRM Lead EU", "Join our team.", "Anywhere in the World"), "Unclear")
+        self.assertEqual(self.label("Support Rep (US-REMOTE)", "Help customers.", "Anywhere in the World"), "Unclear")
+        self.assertEqual(self.label("Assistant Manager - Western Europe", "Grow accounts.", "Anywhere in the World"), "Unclear")
+
+    def test_restrictive_location_beats_boilerplate(self):
+        text = "We serve customers worldwide and allow work from anywhere for up to 8 weeks."
+        self.assertEqual(self.label("Program Manager", text, "US Only"), "Excluded")
+        self.assertEqual(self.label("Program Manager", text, "Canada Only"), "Excluded")
+
+    def test_worldwide_boilerplate_is_not_open(self):
+        self.assertEqual(self.label("Trainer", "We help customers worldwide grow.", ""), "Unclear")
+
+    def test_african_country_names_do_not_match_africa(self):
+        self.assertEqual(eligibility.classify_location("Central African Republic, Chad"), "excluded")
+        self.assertEqual(eligibility.classify_location("Kenya, South Africa, Nigeria"), "open")
+
+    def test_deel_is_a_weak_open_signal(self):
+        self.assertEqual(self.label("Editor", "Engaged as an international contractor through Deel.", ""), "Likely")
+
+    def test_trading_coaching_schemes_flagged(self):
+        self.assertTrue(eligibility.scam_flags("Forex Trader", "Firm Capital + 1:1 Coaching, profit sharing"))
+        self.assertTrue(eligibility.scam_flags("CSR", "Work from home CSR needed urgently"))
+
+
+class PayPhraseTests(unittest.TestCase):
+    def test_title_range_with_k(self):
+        p = pay.parse_pay_phrase("AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend")
+        self.assertEqual((p["low"], p["high"], p["period"]), (3000, 10000, "month"))
+
+    def test_address_numbers_ignored(self):
+        self.assertIsNone(pay.parse_pay_phrase("Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States"))
+
+    def test_up_to_hourly(self):
+        p = pay.parse_pay_phrase("Biophysics Researcher | Up to $110/hr")
+        self.assertEqual((p["high"], p["period"]), (110, "hour"))
+
+    def test_k_on_last_number_only(self):
+        p = pay.parse_salary_text("$80-110k")
+        self.assertEqual((p["low"], p["high"], p["period"]), (80000, 110000, "year"))
+
+    def test_implausible_pay_dropped(self):
+        self.assertIsNone(pay.enrich({"low": 0.3, "high": 0.31, "period": "hour", "currency": "USD"}, 18, 30))
+        self.assertIsNone(pay.enrich({"low": 80, "high": 110, "period": "year", "currency": "USD"}, 18, 30))
+
+
 class LlmParseTests(unittest.TestCase):
     prior = eligibility.Verdict("Unclear")
 

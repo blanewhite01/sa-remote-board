@@ -77,8 +77,12 @@ def too_old(posted: str, max_days: int) -> bool:
 
 
 def build_job(row: dict, verdict: eligibility.Verdict, fx: float, hours_per_week: float) -> dict:
-    salary = row.get("salary") or pay.parse_salary_text(row.get("salary_text", "")) \
-        or pay.parse_salary_text(row["text"][:1500] if re.search(r"[$€£]\s?\d", row["text"][:1500]) else "")
+    salary = (
+        row.get("salary")
+        or pay.parse_salary_text(row.get("salary_text", ""))
+        or pay.parse_pay_phrase(row["title"])
+        or pay.parse_pay_phrase(row["text"][:3000])
+    )
     url = row["url"] if row["url"].startswith("https://") else ""
     return {
         "id": row["id"],
@@ -88,7 +92,7 @@ def build_job(row: dict, verdict: eligibility.Verdict, fx: float, hours_per_week
         "url": url,
         "category": categorise(row["title"], row.get("category_hint", "")),
         "posted": row["posted"],
-        "location": row["location"],
+        "location": row["location"][:120],
         "snippet": snippet(row["text"]),
         "eligibility": {"label": verdict.label, "evidence": verdict.evidence, "method": verdict.method},
         "hours": hours.detect(f"{row['title']}. {row['text']}"),

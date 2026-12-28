@@ -10,6 +10,7 @@ not to hammer the API. One run a day is well inside that.
 import html
 import re
 import sys
+import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -130,19 +131,24 @@ def fetch_wwr() -> List[dict]:
 
 
 def fetch_himalayas() -> List[dict]:
-    data = _get("https://himalayas.app/jobs/api", params={"limit": 100}).json()
-    out = []
-    for j in data.get("jobs", []):
-        restrictions = j.get("locationRestrictions") or []
-        loc = ", ".join(str(r) for r in restrictions) if isinstance(restrictions, list) else str(restrictions)
-        sal = pay.from_numbers(j.get("minSalary"), j.get("maxSalary"), j.get("currency") or "USD", "year")
-        cats = j.get("categories") or []
-        out.append(_row(
-            "himalayas", j.get("guid") or j.get("applicationLink") or j.get("title"),
-            j.get("title"), j.get("companyName"), j.get("applicationLink") or j.get("guid"),
-            loc, strip_html(j.get("description") or j.get("excerpt") or ""),
-            parse_date(j.get("pubDate")), " ".join(map(str, cats)), salary=sal,
-        ))
+    out, page_size = [], 20
+    for page in range(5):
+        data = _get("https://himalayas.app/jobs/api", params={"limit": page_size, "offset": page * page_size}).json()
+        jobs = data.get("jobs", [])
+        for j in jobs:
+            restrictions = j.get("locationRestrictions") or []
+            loc = ", ".join(str(r) for r in restrictions) if isinstance(restrictions, list) else str(restrictions)
+            sal = pay.from_numbers(j.get("minSalary"), j.get("maxSalary"), j.get("currency") or "USD", "year")
+            cats = j.get("categories") or []
+            out.append(_row(
+                "himalayas", j.get("guid") or j.get("applicationLink") or j.get("title"),
+                j.get("title"), j.get("companyName"), j.get("applicationLink") or j.get("guid"),
+                loc, strip_html(j.get("description") or j.get("excerpt") or ""),
+                parse_date(j.get("pubDate")), " ".join(map(str, cats)), salary=sal,
+            ))
+        if len(jobs) < page_size:
+            break
+        time.sleep(1.0)
     return out
 
 
