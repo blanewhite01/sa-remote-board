@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T20:35:43+00:00",
-  "sample": true,
-  "fx": 18.0,
+  "generated_at": "2026-12-28T09:17:22+00:00",
+  "sample": false,
+  "fx": 17.74,
   "hours_per_week": 30.0,
   "tax": {
    "year": "2025/26",
@@ -39,32 +39,32 @@
    ]
   },
   "counts": {
-   "Open": 4,
-   "Likely": 2,
-   "Unclear": 1,
-   "Excluded": 3
+   "Open": 48,
+   "Likely": 4,
+   "Unclear": 23,
+   "Excluded": 133
   },
-  "screened": 10,
+  "screened": 208,
   "sources": {
    "remotive": {
     "name": "Remotive",
     "url": "https://remotive.com",
-    "listings": 4
+    "listings": 11
    },
    "remoteok": {
     "name": "Remote OK",
     "url": "https://remoteok.com",
-    "listings": 2
+    "listings": 100
    },
    "wwr": {
     "name": "We Work Remotely",
     "url": "https://weworkremotely.com",
-    "listings": 2
+    "listings": 100
    },
    "himalayas": {
     "name": "Himalayas",
     "url": "https://himalayas.app",
-    "listings": 2
+    "listings": 20
    }
   },
   "llm": {
@@ -76,50 +76,1318 @@
  },
  "jobs": [
   {
-   "id": "sample:2",
-   "source": "remotive",
-   "title": "Customer Support Agent",
-   "company": "Sample Desk Co (fictional)",
-   "url": "https://example.com/jobs/2",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "wwr",
+   "title": "Remote Event Operations Specialist",
+   "company": "LC GROUP",
+   "url": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "category": "Customer support",
-   "posted": "2026-12-21",
-   "location": "Africa",
-   "snippet": "Answer customers by chat and email. Hours: 9am-5pm EST. We hire in South Africa, Kenya and Nigeria. $1,200 - $1,600 per month.",
+   "posted": "2026-12-28",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: URL: http://prolcgroup.com This is a remote position. We’re looking for a detail-driven Remote Event Operations Specialist to support the coordination of high-impact, client-facing events. In this role, you’ll play a key part in keeping major event operations runnin...",
    "eligibility": {
     "label": "Open",
-    "evidence": "Location: Africa",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/biophysics-researcher-fully-remote-up-to-110-hr-7671978670",
+   "source": "himalayas",
+   "title": "Biophysics Researcher - Fully Remote | Up to $110/hr",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/biophysics-researcher-fully-remote-up-to-110-hr-7671978670?utm_source=api",
+   "category": "Other",
+   "posted": "2026-12-28",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Stochastic Biophysics Ph...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": {
+    "low": 80.0,
+    "high": 110.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 7,
+    "usd_month_high": 9,
+    "net_zar_low": 118,
+    "net_zar_high": 163
+   },
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139538",
+   "source": "remoteok",
+   "title": "Content Orchestrator",
+   "company": "Mission Inbox",
+   "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+   "category": "Content / transcription",
+   "posted": "2026-12-27",
+   "location": "",
+   "snippet": "The Opportunity Mission Inbox gives companies their own dedicated email infrastructure, so their emails land in the inbox instead of spam. We check 50M+ emails every month, and our leadership team has plenty to say about it. We need someone to turn that knowledge into content peo...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "can buy from us matter more. Location You can work from anywhere. We'd love to find someone based in Latin America,",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 24000.0,
+    "high": 24000.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 2000,
+    "usd_month_high": 2000,
+    "net_zar_low": 29048,
+    "net_zar_high": 29048
+   },
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139531",
+   "source": "remoteok",
+   "title": "Staff Machine Learning Scientist (R14406)",
+   "company": "Oportun",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+   "category": "Other",
+   "posted": "2026-12-26",
+   "location": "Worldwide",
+   "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future....",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 2.5,
+    "high": 22.7,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 0,
+    "usd_month_high": 2,
+    "net_zar_low": 4,
+    "net_zar_high": 34
+   },
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139530",
+   "source": "remoteok",
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-26",
+   "location": "",
+   "snippet": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely arou...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware,",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139492",
+   "source": "remoteok",
+   "title": "Head of Product Marketing",
+   "company": "Lattice",
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+   "category": "Other",
+   "posted": "2026-12-24",
+   "location": "Worldwide",
+   "snippet": "This is Marketing at Lattice We're looking for a Head of Product Marketing to accelerate Lattice's upmarket growth and establish Pace, our new AI-native business performance platform. You're an exceptional storyteller, commercially minded strategist, and hands-on leader with expe...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139491",
+   "source": "remoteok",
+   "title": "Creative Director",
+   "company": "Lattice",
+   "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+   "category": "Other",
+   "posted": "2026-12-24",
+   "location": "Worldwide",
+   "snippet": "This is Marketing at Lattice We're looking for a Creative Director to shape Lattice's creative vision and expression as we redefine business performance for a world of people and AI. You'll bring our strategy to life through distinctive brand identities, compelling storytelling,...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "wwr",
+   "title": "Senior PHP Developer, AI-assisted (part-time contract)",
+   "company": "NetworkTigers, Inc.",
+   "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-22",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopi...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "source": "wwr",
+   "title": "Full-Time Video Editor (Remote, Overseas)",
+   "company": "Awe Inspired",
+   "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "category": "Content / transcription",
+   "posted": "2026-12-22",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Los Angeles, CA URL: https://aweinspired.com/ About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic a...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior Technical Recruiter",
+   "company": "MailerLite",
+   "url": "https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Other",
+   "posted": "2026-12-21",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Lithuania URL: https://www.mailerlite.com/company-values MailerLite is one of the fastest-growing email marketing services. We help more than 1 million businesses around the world stay in touch with their customers. Today, we are a team of more than 180 dreamers, ad...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "overlap",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "4 hours of overlap with the team"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "source": "wwr",
+   "title": "Motion Designer",
+   "company": "garden3d",
+   "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "category": "Other",
+   "posted": "2026-12-20",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: New York City URL: https://garden3d.net/ We are hiring a contract Motion Designer for the garden3d creative collective, to animate everything we ship, from product UIs to case study films. Original job posting link About garden3d We are worker owned creative collect...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Python Coding AI Trainer",
+   "company": "Code4AI",
+   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "AI training",
+   "posted": "2026-12-19",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 55.0,
+    "high": 100.0,
+    "period": "hour",
+    "currency": "USD",
+    "usd_month_low": 7150,
+    "usd_month_high": 13000,
+    "net_zar_low": 84664,
+    "net_zar_high": 142738
+   },
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "title": "Part Time: Growth & Marketing Manager",
+   "company": "Grouse Software Labs Inc",
+   "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-19",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Vancouver, Canada URL: https://www.smsreminder.app About The Role We build simple scheduling and appointment reminder tools that help small businesses run their business smoothly and keep their schedules optimized. We’re hiring a part-time, as-needed Growth & Market...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remotive:2091138",
+   "source": "remotive",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-18",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "snippet": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on you...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "title": "Head of Marketing & Communications",
+   "company": "garden3d",
+   "url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-17",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: New York City URL: https://garden3d.net/ We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. More details if you check our original job posting link About garden3d We are wor...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
+   "company": "Lunavia",
+   "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-17",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com AI Short Dramas | Direct Response Scripts | Meta Ads | Full-Time or Part-Time For every $1M your ads spend, you earn $10,000 to $30,000. AI dramas are where we're putting our spen...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 19904.0,
+    "high": 80212.0,
+    "period": "month",
+    "currency": "USD",
+    "usd_month_low": 19904,
+    "usd_month_high": 80212,
+    "net_zar_low": 210116,
+    "net_zar_high": 798681
+   },
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "wwr",
+   "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
+   "company": "Working Solutions",
+   "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "category": "Customer support",
+   "posted": "2026-12-17",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Texas URL: https://jobs.workingsolutions.com/ Responsibilities No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. You will assist customers via various suppor...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "fixed",
+    "tz": "CST",
+    "note": "7am to 11pm CST converted",
+    "local": "07:00-23:00",
+    "sast": "15:00-07:00",
+    "late": true
+   },
+   "pay": {
+    "low": 0.3,
+    "high": 0.31,
+    "period": "hour",
+    "currency": "USD",
+    "usd_month_low": 39,
+    "usd_month_high": 40,
+    "net_zar_low": 692,
+    "net_zar_high": 715
+   },
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Senior Software Engineer",
+   "company": "Collaboration.Ai",
+   "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-16",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to acceler...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "Remote Market Mentor (Training)",
+   "company": "Acera",
+   "url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2026-12-16",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance (DeFi), blockchain tec...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Healthcare Sales Specialist",
+   "company": "Oasis Marketing Solutions",
+   "url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-15",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Pearland, TX URL: https://oasismarketingsolutions.com/ Oasis Marketing Solutions is a nationwide call center with 17 years of strong client relationships. Our sales team is growing, and we're looking for friendly, motivated people to join us! You will call seniors,...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "wwr",
+   "title": "Technical Support Engineer (Laravel/PHP)",
+   "company": "FansAPI",
+   "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "category": "Customer support",
+   "posted": "2026-12-15",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Tallinn, Estonia URL: https://fansapi.com Contractor (B2B), remote. Europe or the Americas preferred. We mainly need coverage of US time zones. You're a developer who likes helping customers of every technical level, from senior developers to people building their f...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "Junior Client Accounting Manager",
+   "company": "Flag Theory",
+   "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2026-12-13",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote URL: https://flagtheory.com/ About the role We are looking for a Junior Client Accounting Manager to handle day-to-day accounting and financial reporting for a portfolio of international client entities. You will report to a Senior Accounting Manager and work...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Intermediate Backend Engineer, Pipeline Authoring",
+   "company": "GitLab",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-13",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Intermediate Backend Engineer, Abuse Engineering",
+   "company": "GitLab",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-13",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Intermediate Backend Engineer",
+   "company": "GitLab",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-12",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 m...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Lakebase Associate Director, Public Sector",
+   "company": "Databricks",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-12",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote - Washington D.C. While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks is seeking a Lakebase Associate Director to help customers modernize their operational data foundation with...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Screening Manager",
+   "company": "Coinbase",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-11",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Lifecycle CRM Lead EU",
+   "company": "Bybit",
+   "url": "https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-11",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first m...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Senior Software Engineer, Core Service Interfaces",
+   "company": "Okta",
+   "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-11",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless dri...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/bybit-senior-creative-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Senior Creative Specialist",
+   "company": "Bybit",
+   "url": "https://weworkremotely.com/remote-jobs/bybit-senior-creative-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-10",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first m...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Senior Backend Product Software Engineer",
+   "company": "Dropbox",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-10",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver excep...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "VIP Lead, Northeast Asia",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-10",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Technical Program Manager - Business Systems",
+   "company": "JetBrains",
+   "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-09",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Berlin, Germany; Limassol, Cyprus; Madrid, Spain; Munich, Germany; Paphos, Cyprus; Prague, Czech Republic; Remote, Germany; Warsaw, Poland; Yerevan, Armenia About JetBrains We create intelligent software development tools for developers and teams. More than 15 milli...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-switchboard?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Engineering Manager, Switchboard",
+   "company": "GitLab",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-switchboard?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-09",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More t...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remotive:2086540",
+   "source": "remotive",
+   "title": "Inside Sales Contractor",
+   "company": "Credit Wellness, LLC",
+   "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-08",
+   "location": "Worldwide",
+   "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive training and continuous sa...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
     "method": "rules"
    },
    "hours": {
     "mode": "fixed",
     "tz": "EST",
-    "note": "9am-5pm EST converted",
-    "local": "09:00-17:00",
-    "sast": "16:00-00:00",
+    "note": "10 AM - 6 PM EST converted",
+    "local": "10:00-18:00",
+    "sast": "17:00-01:00",
     "late": true
    },
    "pay": {
-    "low": 1200.0,
-    "high": 1600.0,
-    "period": "month",
+    "low": 25000.0,
+    "high": 35000.0,
+    "period": "year",
     "currency": "USD",
-    "usd_month_low": 1200,
-    "usd_month_high": 1600,
-    "net_zar_low": 19001,
-    "net_zar_high": 24329
+    "usd_month_low": 2083,
+    "usd_month_high": 2917,
+    "net_zar_low": 30068,
+    "net_zar_high": 39820
    },
    "flags": []
   },
   {
-   "id": "sample:1",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
+   "company": "Maverick Trading",
+   "url": "https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2026-12-08",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Salt Lake City, UT, USA URL: http://mavericktrading.com Since 1997, Maverick has funded and coached traders, and our coaches and staff are traders themselves. We know the drawdowns, the discipline and the doubt because we've lived them. Here you'll get coaching from...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)",
+   "company": "Maverick Currencies",
+   "url": "https://weworkremotely.com/remote-jobs/maverick-currencies-remote-forex-crypto-trader-firm-capital-1-1-coaching-profit-share?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2026-12-08",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Salt Lake City, Utah, USA URL: https://maverickcurrencies.com Since 1997, Maverick has funded and coached traders, and our coaches and staff are traders themselves. We know the drawdowns, the discipline and the doubt because we've lived them. Here you'll get coachin...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Assistant VIP Relationship Manager - Western Europe",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-08",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Netherlands (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and de...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remotive:2091045",
    "source": "remotive",
-   "title": "AI Annotation Specialist",
-   "company": "Sample Labs (fictional)",
-   "url": "https://example.com/jobs/1",
-   "category": "AI training",
-   "posted": "2026-12-20",
+   "title": "Tier III Service Desk Engineer",
+   "company": "Unio Digital",
+   "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-07",
    "location": "Worldwide",
-   "snippet": "Label and review model outputs. Independent contractor, flexible hours. Pay is $25-35/hour. Open to candidates worldwide.",
+   "snippet": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 S...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "VIP Relationship Manager, Northeast Asia",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-07",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Institution Growth & Business Management Manager",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Other",
+   "posted": "2026-12-07",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and dec...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remotive:1185979",
+   "source": "remotive",
+   "title": "Freelance Writer",
+   "company": "IAPWE",
+   "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+   "category": "Content / transcription",
+   "posted": "2026-12-04",
+   "location": "Worldwide",
+   "snippet": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to write about include the following (you ca...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 50.0,
+    "high": 75.0,
+    "period": "hour",
+    "currency": "USD",
+    "usd_month_low": 6500,
+    "usd_month_high": 9750,
+    "net_zar_low": 77859,
+    "net_zar_high": 111020
+   },
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "wwr",
+   "title": "Senior .NET Developer",
+   "company": "Lemon.io",
+   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-04",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers throug...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remotive:1749306",
+   "source": "remotive",
+   "title": "Freelance Copywriter",
+   "company": "Coalition Technologies",
+   "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+   "category": "Content / transcription",
+   "posted": "2026-12-02",
+   "location": "Worldwide",
+   "snippet": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong research ability, a...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Worldwide",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CT",
+    "note": "CT mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "17:00-01:00",
+    "late": true
+   },
+   "pay": {
+    "low": 20000.0,
+    "high": 35000.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 1667,
+    "usd_month_high": 2917,
+    "net_zar_low": 24901,
+    "net_zar_high": 39820
+   },
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Copy Writer",
+   "company": "Contra",
+   "url": "https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Content / transcription",
+   "posted": "2026-12-01",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: San Francisco, CA URL: http://bit.ly/3kLhMdk About Contra Labs Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their tools across design, video, development, and beyond. Our research i...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Content writer",
+   "company": "Contra",
+   "url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Content / transcription",
+   "posted": "2026-12-01",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: San Francisco, CA URL: http://bit.ly/3kLhMdk About Contra Labs Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their tools across design, video, development, and beyond. Our research i...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "wwr",
+   "title": "Community Specialist (Support & Social Media) - Remote",
+   "company": "Meowtel",
+   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "category": "Customer support",
+   "posted": "2026-12-01",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting app in the U.S., and w...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "PT",
+    "note": "PT mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "19:00-03:00",
+    "late": true
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remotive:2091165",
+   "source": "remotive",
+   "title": "Full-Stack Developer",
+   "company": "Fluence International, Inc.",
+   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+   "category": "Tech / QA / dev",
+   "posted": "2026-11-29",
+   "location": "Worldwide",
+   "snippet": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design L...",
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Worldwide",
@@ -134,153 +1402,261 @@
     "note": "Flexible or asynchronous hours"
    },
    "pay": {
-    "low": 25.0,
-    "high": 35.0,
-    "period": "hour",
-    "currency": "USD",
-    "usd_month_low": 3250,
-    "usd_month_high": 4550,
-    "net_zar_low": 44065,
-    "net_zar_high": 58131
-   },
-   "flags": []
-  },
-  {
-   "id": "sample:7",
-   "source": "himalayas",
-   "title": "Legal Expert, AI Trainer",
-   "company": "Sample Data Co (fictional)",
-   "url": "https://example.com/jobs/7",
-   "category": "Expert evaluation",
-   "posted": "2026-12-16",
-   "location": "Worldwide",
-   "snippet": "Review AI answers on competition law. JD or equivalent needed. Contract role, remote from anywhere in the world. $80-130/hour.",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Worldwide",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": {
-    "low": 80.0,
-    "high": 130.0,
-    "period": "hour",
-    "currency": "USD",
-    "usd_month_low": 10400,
-    "usd_month_high": 16900,
-    "net_zar_low": 118826,
-    "net_zar_high": 183176
-   },
-   "flags": []
-  },
-  {
-   "id": "sample:9",
-   "source": "remoteok",
-   "title": "Data Entry Clerk",
-   "company": "Sample Quick Cash (fictional)",
-   "url": "https://example.com/jobs/9",
-   "category": "Other",
-   "posted": "2026-12-14",
-   "location": "Worldwide",
-   "snippet": "No experience needed. Earn $500 per day. You must buy your own equipment from our supplier and pay a registration fee. Contact us on Telegram.",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Worldwide",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": {
-    "low": 500.0,
-    "high": 500.0,
+    "low": 3500.0,
+    "high": 5000.0,
     "period": "month",
     "currency": "USD",
-    "usd_month_low": 500,
-    "usd_month_high": 500,
-    "net_zar_low": 8816,
-    "net_zar_high": 8816
+    "usd_month_low": 3500,
+    "usd_month_high": 5000,
+    "net_zar_low": 46264,
+    "net_zar_high": 62155
    },
-   "flags": [
-    "must buy your own equipment from our supplier and pay a registration fee. Contact us on Telegram.",
-    "No experience needed. Earn $500 per day. You must buy your own equipment from our supplier and pay a registration fee. Contact us on",
-    "from our supplier and pay a registration fee. Contact us on Telegram."
-   ]
+   "flags": []
   },
   {
-   "id": "sample:3",
-   "source": "remoteok",
-   "title": "Senior Backend Engineer",
-   "company": "Sample Cloud Inc (fictional)",
-   "url": "https://example.com/jobs/3",
-   "category": "Tech / QA / dev",
-   "posted": "2026-12-19",
-   "location": "",
-   "snippet": "Build APIs in Python. We are a global team and pay contractors by invoice. At least 4 hours of overlap with the US Pacific team.",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "source": "wwr",
+   "title": "Staff Product Designer, AI Automations and Events",
+   "company": "GitLab",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "category": "Other",
+   "posted": "2026-12-23",
+   "location": "EMEA Only",
+   "snippet": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerat...",
    "eligibility": {
     "label": "Likely",
-    "evidence": "Backend Engineer. Build APIs in Python. We are a global team and pay contractors by invoice. At least 4 hours of overlap",
+    "evidence": "Location: EMEA Only",
     "method": "rules"
    },
    "hours": {
-    "mode": "overlap",
+    "mode": "flexible",
     "tz": null,
     "local": null,
     "sast": null,
     "late": false,
-    "note": "4 hours of overlap with the team"
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "source": "wwr",
+   "title": "Staff Product Designer, AI Models",
+   "company": "GitLab",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "category": "Other",
+   "posted": "2026-12-23",
+   "location": "EMEA Only",
+   "snippet": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerat...",
+   "eligibility": {
+    "label": "Likely",
+    "evidence": "Location: EMEA Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139436",
+   "source": "remoteok",
+   "title": "Video Editor",
+   "company": "Awe Inspired",
+   "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+   "category": "Content / transcription",
+   "posted": "2026-12-22",
+   "location": "",
+   "snippet": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, a...",
+   "eligibility": {
+    "label": "Likely",
+    "evidence": "the US) Engaged as a full-time international contractor through Deel, paid monthly in USD To Apply Please share:",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
    },
    "pay": {
-    "low": 90000,
-    "high": 130000,
+    "low": 30000.0,
+    "high": 50000.0,
     "period": "year",
     "currency": "USD",
-    "usd_month_low": 7500,
-    "usd_month_high": 10833,
-    "net_zar_low": 89460,
-    "net_zar_high": 123116
+    "usd_month_low": 2500,
+    "usd_month_high": 4167,
+    "net_zar_low": 35088,
+    "net_zar_high": 53431
    },
    "flags": []
   },
   {
-   "id": "sample:10",
-   "source": "remotive",
-   "title": "QA Tester",
-   "company": "Sample Apps (fictional)",
-   "url": "https://example.com/jobs/10",
-   "category": "Tech / QA / dev",
-   "posted": "2026-12-13",
-   "location": "Remote",
-   "snippet": "Test mobile apps before release. Core hours 10am-6pm CET. Contractor agreement. EMEA candidates preferred. EUR 2,000 per month.",
+   "id": "remoteok:1139413",
+   "source": "remoteok",
+   "title": "Solutions Architect - Israel",
+   "company": "ClickHouse",
+   "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413",
+   "category": "Customer support",
+   "posted": "2026-12-22",
+   "location": "EMEA",
+   "snippet": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse....",
    "eligibility": {
     "label": "Likely",
-    "evidence": "Core hours 10am-6pm CET. Contractor agreement. EMEA candidates preferred. EUR 2,000 per month.",
+    "evidence": "Location: EMEA",
     "method": "rules"
    },
    "hours": {
-    "mode": "fixed",
-    "tz": "CET",
-    "note": "10am-6pm CET converted",
-    "local": "10:00-18:00",
-    "sast": "11:00-19:00",
-    "late": false
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139533",
+   "source": "remoteok",
+   "title": "Senior Marketing Orchestration Manager",
+   "company": "Ping Identity",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-26",
+   "location": "US Only",
+   "snippet": "About Ping Identity:Â At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping | Location: US Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139529",
+   "source": "remoteok",
+   "title": "Program Manager, Customer Data & AI Enablement",
+   "company": "Thomson Reuters",
+   "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-25",
+   "location": "Canada Only",
+   "snippet": "Job Description: The Program Manager, Customer Data & AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to enhance customer experience and drive business growth. Key Responsibilities: Progra...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: Canada Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "source": "wwr",
+   "title": "Technical Trainer",
+   "company": "Ping Identity",
+   "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-25",
+   "location": "USA Only",
+   "snippet": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping | Location: USA Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139507",
+   "source": "remoteok",
+   "title": "CUDA Python Technical Product Manager",
+   "company": "NVIDIA",
+   "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+   "category": "Other",
+   "posted": "2026-12-24",
+   "location": "US Only",
+   "snippet": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus o...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "GPU programming for millions of developers worldwide. What youâll be doing: Drive the CUDA distribution | Location: US Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/chief-rebel-sales-development-representative-sdr-fintech?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "title": "Sales Development Representative (SDR) – Fintech",
+   "company": "Chief Rebel",
+   "url": "https://weworkremotely.com/remote-jobs/chief-rebel-sales-development-representative-sdr-fintech?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-24",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Austin,TX URL: https://withchief.com/ Compensation: $1,500–$2,500 USD/month base + uncapped performance bonuses [OTE: $40K-50K] Working hours: Overlap with US Central Time About Chief We’re a venture-backed fintech startup on a mission to reinvent how banks lend to...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | all aspects of your role. Experience targeting US-based executives and decision-makers. Strong organizational",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
    },
    "pay": {
-    "low": 2000.0,
-    "high": 2000.0,
-    "period": "month",
+    "low": 1500.0,
+    "high": 2500.0,
+    "period": "hour",
     "currency": "EUR",
     "usd_month_low": null,
     "usd_month_high": null,
@@ -290,18 +1666,496 @@
    "flags": []
   },
   {
-   "id": "sample:6",
-   "source": "himalayas",
-   "title": "Content Writer",
-   "company": "Sample Media (fictional)",
-   "url": "https://example.com/jobs/6",
-   "category": "Content / transcription",
-   "posted": "2026-12-22",
+   "id": "remoteok:1139472",
+   "source": "remoteok",
+   "title": "Market Unit Leader - Insurance",
+   "company": "WNS Global Services",
+   "url": "https://remoteOK.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472",
+   "category": "Other",
+   "posted": "2026-12-23",
+   "location": "UK Only",
+   "snippet": "Company Description About Capgemini Intelligent Business Operations (IBO) Transforming Business Operations. Powered by AI. Driven by Innovation. Capgemini's Intelligent Business Operations (IBO) is a newly established Global Business Line that brings together the complementary st...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "ambition to make AI real for businesses worldwide. As organisations increasingly move from AI | Location: UK Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139468",
+   "source": "remoteok",
+   "title": "Work from Home CSR Needed Urgently $6k Monthly",
+   "company": "LaBottega USA",
+   "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+   "category": "Virtual assistant",
+   "posted": "2026-12-23",
    "location": "",
-   "snippet": "Write weekly articles for our blog. Work on your own schedule. Paid per article.",
+   "snippet": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The t...",
    "eligibility": {
     "label": "Unclear",
     "evidence": "",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "PT",
+    "note": "PT mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "19:00-03:00",
+    "late": true
+   },
+   "pay": {
+    "low": 200000.0,
+    "high": 240000.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 16667,
+    "usd_month_high": 20000,
+    "net_zar_low": 178522,
+    "net_zar_high": 211053
+   },
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139466",
+   "source": "remoteok",
+   "title": "IT & Security Lead",
+   "company": "OpsMill",
+   "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+   "category": "Customer support",
+   "posted": "2026-12-23",
+   "location": "",
+   "snippet": "About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the part...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139462",
+   "source": "remoteok",
+   "title": "Head of CX Sales, APAC",
+   "company": "Zoom",
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-23",
+   "location": "Oceania",
+   "snippet": "What you can expect As Head of CX Sales, APAC, you will shape regional growth for Zoomâs customer experience portfolio by building a focused sales strategy and turning it into measurable market impact. You will hire, develop, and lead a team of CX Sales Specialists while partne...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "the team passionately engages with clients worldwide. Through strategic partnerships and a customer-centric | Location: Oceania",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139450",
+   "source": "remoteok",
+   "title": "Principal Software Engineer Cloud Networking",
+   "company": "Vultr",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-23",
+   "location": "US Only",
+   "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "and actual network state converged across a worldwide fleet. This is a highly visible, hands-on technical | Location: US Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 3.5,
+    "high": 2024.0,
+    "period": "month",
+    "currency": "USD",
+    "usd_month_low": 4,
+    "usd_month_high": 2024,
+    "net_zar_low": 62,
+    "net_zar_high": 29342
+   },
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139449",
+   "source": "remoteok",
+   "title": "Fraud Ops Analyst",
+   "company": "Sardine",
+   "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
+   "category": "Other",
+   "posted": "2026-12-23",
+   "location": "US Only",
+   "snippet": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is s...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward | Location: US Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": {
+    "low": 95000.0,
+    "high": 120000.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 7917,
+    "usd_month_high": 10000,
+    "net_zar_low": 92690,
+    "net_zar_high": 113460
+   },
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "wwr",
+   "title": "Staff Product Manager, Compliance",
+   "company": "ClickHouse",
+   "url": "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "category": "Other",
+   "posted": "2026-12-23",
+   "location": "USA Only",
+   "snippet": "Headquarters: United States We’re on a mission to transform how companies use data. Come be a part of our journey! This role sits at the intersection of product management, security engineering, compliance, legal, and cloud infrastructure. You will drive hands-on execution and te...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "capabilities that support regulated industries worldwide. Execute the technical requirements for sovereign cloud | Location: USA Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139434",
+   "source": "remoteok",
+   "title": "Renewal Specialist - Europe",
+   "company": "Graylog",
+   "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-europe-graylog-1139434",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-22",
+   "location": "UK Only",
+   "snippet": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "London, or Houston, or from a home office anywhere in the world. Prefer the office? Go for it. Want to hot-desk now and | Location: UK Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139432",
+   "source": "remoteok",
+   "title": "Renewal Specialist - North America",
+   "company": "Graylog",
+   "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-22",
+   "location": "US Only",
+   "snippet": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "London, or Houston, or from a home office anywhere in the world. Prefer the office? Go for it. Want to hot-desk now and | Location: US Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139431",
+   "source": "remoteok",
+   "title": "Audit/Accounting AI Solutions Specialist",
+   "company": "Thomson Reuters",
+   "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
+   "category": "Finance / billing",
+   "posted": "2026-12-22",
+   "location": "US Only",
+   "snippet": "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors and accountants to translate their subject matter expertise into our fiduciary...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: US Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139421",
+   "source": "remoteok",
+   "title": "Manager, AI Implementation (Firm Library & Integrations)",
+   "company": "Thomson Reuters",
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
+   "category": "Other",
+   "posted": "2026-12-22",
+   "location": "US Only",
+   "snippet": "Job Description The Manager, AI Implementation (Firm Library & Integrations) is the technical owner of how law firms connect their own documents to Noetica. This person leads Firm Library deployments on iManage Cloud, from self-serve Turnkey setups to earlier managed integrations...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: US Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "wwr",
+   "title": "Tax Advisory AI Solutions Specialist",
+   "company": "Thomson Reuters",
+   "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "category": "Other",
+   "posted": "2026-12-22",
+   "location": "USA Only",
+   "snippet": "Headquarters: United States of America, Eagan, Minnesota Tax Advisory AI Solutions Specialist Job Description: Our mission is to transform the tax advisory profession and support our customers' success year-round, equipping them to be strategic business partners to their clients....",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve | Location: USA Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "Mortgage Originator - Team Leader - Remote",
+   "company": "Mortgage and Beyond",
+   "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2026-12-17",
+   "location": "USA Only",
+   "snippet": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "your time with clients instead of paperwork. Work from anywhere. This is a remote position. Build your business on your own | Location: USA Only",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "title": "Enterprise Account Executive",
+   "company": "C4Media Inc.",
+   "url": "https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "category": "Sales / lead gen",
+   "posted": "2026-12-15",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Toronto, Ontario URL: https://www.c4media.com/ C4Media Inc. is seeking a results-driven Account Executive, Enterprise Sales to drive new business growth, with approximately 85% of the role focused on acquiring new enterprise customers. You will own the full sales cy...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | contributions towards healthcare expenses for US-based employees. Diversity Our company culture promotes and",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Staff Software Engineer (TS/SCI)",
+   "company": "Okta",
+   "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-12",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Maryland Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless d...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | Must be a U.S. Citizen. Candidate must possess an active clearance or have the ability to obtain and maintain a high-level",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "remotive:1680495",
+   "source": "remotive",
+   "title": "Remote Office Assistant",
+   "company": "Coalition Technologies",
+   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+   "category": "Virtual assistant",
+   "posted": "2026-12-11",
+   "location": "Worldwide",
+   "snippet": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, disc...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Worldwide | vision, and life insurance packages for eligible US-based team members International Health Insurance Reimbursement",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "fixed",
+    "tz": "PACIFIC",
+    "note": "9:00 a.m. to 6:00 p.m. Pacific converted",
+    "local": "09:00-18:00",
+    "sast": "19:00-04:00",
+    "late": true
+   },
+   "pay": {
+    "low": 52000.0,
+    "high": 353000.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 4333,
+    "usd_month_high": 29417,
+    "net_zar_low": 55176,
+    "net_zar_high": 302953
+   },
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Senior Frontend Software Engineer, Consumer Engineering",
+   "company": "Reddit",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-07",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "wwr",
+   "title": "Front End Software Engineer, Consumer Engineering",
+   "company": "Reddit",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-04",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: Anywhere in the World | candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay",
     "method": "rules"
    },
    "hours": {
