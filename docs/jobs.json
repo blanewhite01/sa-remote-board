@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T10:54:15+00:00",
+  "generated_at": "2026-12-30T10:41:19+00:00",
   "sample": false,
-  "fx": 17.84,
+  "fx": 17.88,
   "hours_per_week": 30.0,
   "tax": {
    "year": "2025/26",
@@ -41,10 +41,10 @@
   "counts": {
    "Open": 40,
    "Likely": 4,
-   "Unclear": 13,
-   "Excluded": 223
+   "Unclear": 12,
+   "Excluded": 210
   },
-  "screened": 280,
+  "screened": 266,
   "sources": {
    "remotive": {
     "name": "Remotive",
@@ -76,6 +76,32 @@
  },
  "jobs": [
   {
+   "id": "himalayas:https://himalayas.app/companies/cellebrite/jobs/senior-vulnerability-researcher",
+   "source": "himalayas",
+   "title": "Senior Vulnerability Researcher",
+   "company": "Cellebrite",
+   "url": "https://himalayas.app/companies/cellebrite/jobs/senior-vulnerability-researcher?utm_source=api",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Ben",
+   "snippet": "Description Company Overview: Cellebrite ’s (Nasdaq: CLBT) mission is to enable its global customers to protect and save lives by enhancing digital investigations and intelligence gathering to accelerate justice in communities around the world. Cellebrite ’s AI-powered Digital In...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Afghanistan, Albania, Algeria, Andorra, Angola, Antarctic...",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
    "title": "Marketing Contractor",
@@ -105,43 +131,8 @@
     "currency": "USD",
     "usd_month_low": 3900,
     "usd_month_high": 6500,
-    "net_zar_low": 50827,
-    "net_zar_high": 78236
-   },
-   "flags": []
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/allcares/jobs/senior-sales-development-representative",
-   "source": "himalayas",
-   "title": "Senior Sales Development Representative",
-   "company": "AllCares",
-   "url": "https://himalayas.app/companies/allcares/jobs/senior-sales-development-representative?utm_source=api",
-   "category": "Sales / lead gen",
-   "posted": "2026-12-29",
-   "location": "Jersey, South Africa, United Kingdom",
-   "snippet": "About Firstlight Firstlight is a software group serving the private wealth sector. Our products help regulated financial services firms simplify complex regulatory and operational processes, reduce manual work and maintain clear audit trails. Our product portfolio includes: Wealt...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Jersey, South Africa, United Kingdom",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": {
-    "low": 45000.0,
-    "high": 55000.0,
-    "period": "year",
-    "currency": "GBP",
-    "usd_month_low": null,
-    "usd_month_high": null,
-    "net_zar_low": null,
-    "net_zar_high": null
+    "net_zar_low": 50920,
+    "net_zar_high": 78385
    },
    "flags": []
   },
@@ -227,8 +218,8 @@
     "currency": "USD",
     "usd_month_low": 2000,
     "usd_month_high": 2000,
-    "net_zar_low": 29183,
-    "net_zar_high": 29183
+    "net_zar_low": 29237,
+    "net_zar_high": 29237
    },
    "flags": []
   },
@@ -311,15 +302,15 @@
    "flags": []
   },
   {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
    "source": "wwr",
-   "title": "Senior React Full-stack Developer",
-   "company": "Lemon.io",
-   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Tech / QA / dev",
+   "title": "Full-Time Video Editor (Remote, Overseas)",
+   "company": "Awe Inspired",
+   "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "category": "Content / transcription",
    "posted": "2026-12-22",
    "location": "Anywhere in the World",
-   "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hi...",
+   "snippet": "Headquarters: Los Angeles, CA URL: https://aweinspired.com/ About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic a...",
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Anywhere in the World",
@@ -337,15 +328,15 @@
    "flags": []
   },
   {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "wwr",
-   "title": "Full-Time Video Editor (Remote, Overseas)",
-   "company": "Awe Inspired",
-   "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "category": "Content / transcription",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "category": "Tech / QA / dev",
    "posted": "2026-12-22",
    "location": "Anywhere in the World",
-   "snippet": "Headquarters: Los Angeles, CA URL: https://aweinspired.com/ About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic a...",
+   "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hi...",
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Anywhere in the World",
@@ -444,8 +435,8 @@
     "currency": "USD",
     "usd_month_low": 7150,
     "usd_month_high": 16250,
-    "net_zar_low": 85078,
-    "net_zar_high": 175334
+    "net_zar_low": 85243,
+    "net_zar_high": 175683
    },
    "flags": []
   },
@@ -895,8 +886,8 @@
     "currency": "USD",
     "usd_month_low": 2083,
     "usd_month_high": 2917,
-    "net_zar_low": 30209,
-    "net_zar_high": 40003
+    "net_zar_low": 30265,
+    "net_zar_high": 40076
    },
    "flags": []
   },
@@ -982,8 +973,8 @@
     "currency": "USD",
     "usd_month_low": 6500,
     "usd_month_high": 9750,
-    "net_zar_low": 78236,
-    "net_zar_high": 111547
+    "net_zar_low": 78385,
+    "net_zar_high": 111756
    },
    "flags": []
   },
@@ -1043,8 +1034,8 @@
     "currency": "USD",
     "usd_month_low": 1667,
     "usd_month_high": 2917,
-    "net_zar_low": 25023,
-    "net_zar_high": 40003
+    "net_zar_low": 25071,
+    "net_zar_high": 40076
    },
    "flags": []
   },
@@ -1264,8 +1255,8 @@
     "currency": "USD",
     "usd_month_low": 2500,
     "usd_month_high": 4167,
-    "net_zar_low": 35245,
-    "net_zar_high": 53672
+    "net_zar_low": 35308,
+    "net_zar_high": 53768
    },
    "flags": []
   },
@@ -1296,44 +1287,18 @@
    "flags": []
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/ista-personnel-solutions/jobs/junior-procurement-support-coordinator-est-hours",
-   "source": "himalayas",
-   "title": "Junior Procurement Support Coordinator- EST Hours",
-   "company": "ISTA Personnel Solutions",
-   "url": "https://himalayas.app/companies/ista-personnel-solutions/jobs/junior-procurement-support-coordinator-est-hours?utm_source=api",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Live Show Producer (Remote - Canada)",
+   "company": "Turtles",
+   "url": "https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "category": "Other",
    "posted": "2026-12-29",
-   "location": "South Africa",
-   "snippet": "ISTA Personnel Solutions is a dynamic and fast-growing BPO company. We are not a recruitment agency. We partner with international US clients and integrate our staff members directly within our clients' operations. We focus on long-term placements where you contribute directly to...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "Location: South Africa | Procurement Support Coordinator to join a growing US-based healthcare support team. In this role, you will support",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "fixed",
-    "tz": "EST",
-    "note": "9am to 6pm EST converted",
-    "local": "09:00-18:00",
-    "sast": "16:00-01:00",
-    "late": true
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/driversnote-customer-success-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "title": "Customer Success Manager, APAC",
-   "company": "Driversnote",
-   "url": "https://weworkremotely.com/remote-jobs/driversnote-customer-success-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "category": "Customer support",
-   "posted": "2026-12-28",
    "location": "Anywhere in the World",
-   "snippet": "Headquarters: Copenhagen URL: https://www.driversnote.com/ About Driversnote Driversnote is a profitable, product-led SaaS company based in Copenhagen that helps over 4.5 million users simplify mileage tracking, with paying customers in 100+ countries. Our core product is a freem...",
+   "snippet": "Headquarters: New York URL: https://www.turtles.com/ Live Show Producer Run our live shopping shows from behind the scenes and make every one of them great. Remote (Canada) · full-time · Turtles Live Location: Remote Canada Compensation: CA$6,250/month We're looking to fill this...",
    "eligibility": {
     "label": "Unclear",
-    "evidence": "Location: Anywhere in the World | Title: Customer Success Manager, APAC",
+    "evidence": "Location: Anywhere in the World | Title: Live Show Producer (Remote - Canada)",
     "method": "rules"
    },
    "hours": {
@@ -1344,7 +1309,16 @@
     "late": false,
     "note": "No hours stated"
    },
-   "pay": null,
+   "pay": {
+    "low": 6250.0,
+    "high": 6250.0,
+    "period": "month",
+    "currency": "USD",
+    "usd_month_low": 6250,
+    "usd_month_high": 6250,
+    "net_zar_low": 75748,
+    "net_zar_high": 75748
+   },
    "flags": []
   },
   {
@@ -1403,8 +1377,8 @@
     "currency": "USD",
     "usd_month_low": 1500,
     "usd_month_high": 2500,
-    "net_zar_low": 22822,
-    "net_zar_high": 35245
+    "net_zar_low": 22865,
+    "net_zar_high": 35308
    },
    "flags": []
   },
@@ -1438,8 +1412,8 @@
     "currency": "USD",
     "usd_month_low": 16667,
     "usd_month_high": 20000,
-    "net_zar_low": 179423,
-    "net_zar_high": 212134
+    "net_zar_low": 179781,
+    "net_zar_high": 212563
    },
    "flags": []
   },
@@ -1499,8 +1473,8 @@
     "currency": "USD",
     "usd_month_low": 4333,
     "usd_month_high": 4333,
-    "net_zar_low": 55427,
-    "net_zar_high": 55427
+    "net_zar_low": 55527,
+    "net_zar_high": 55527
    },
    "flags": []
   },
