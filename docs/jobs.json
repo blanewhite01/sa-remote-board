@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T10:41:19+00:00",
+  "generated_at": "2026-12-31T10:48:05+00:00",
   "sample": false,
-  "fx": 17.88,
+  "fx": 17.95,
   "hours_per_week": 30.0,
   "tax": {
    "year": "2025/26",
@@ -39,17 +39,17 @@
    ]
   },
   "counts": {
-   "Open": 40,
+   "Open": 44,
    "Likely": 4,
-   "Unclear": 12,
-   "Excluded": 210
+   "Unclear": 13,
+   "Excluded": 218
   },
-  "screened": 266,
+  "screened": 279,
   "sources": {
    "remotive": {
     "name": "Remotive",
     "url": "https://remotive.com",
-    "listings": 10
+    "listings": 9
    },
    "remoteok": {
     "name": "Remote OK",
@@ -76,18 +76,304 @@
  },
  "jobs": [
   {
-   "id": "himalayas:https://himalayas.app/companies/cellebrite/jobs/senior-vulnerability-researcher",
-   "source": "himalayas",
-   "title": "Senior Vulnerability Researcher",
-   "company": "Cellebrite",
-   "url": "https://himalayas.app/companies/cellebrite/jobs/senior-vulnerability-researcher?utm_source=api",
-   "category": "Tech / QA / dev",
+   "id": "remoteok:1139589",
+   "source": "remoteok",
+   "title": "Sales Engineering Director - Emerging Markets",
+   "company": "Zscaler",
+   "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+   "category": "Sales / lead gen",
    "posted": "2026-12-30",
-   "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Ben",
-   "snippet": "Description Company Overview: Cellebrite ’s (Nasdaq: CLBT) mission is to enable its global customers to protect and save lives by enhancing digital investigations and intelligence gathering to accelerate justice in communities around the world. Cellebrite ’s AI-powered Digital In...",
+   "location": "EMEA",
+   "snippet": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applicatio...",
    "eligibility": {
     "label": "Open",
-    "evidence": "Location: Afghanistan, Albania, Algeria, Andorra, Angola, Antarctic...",
+    "evidence": "connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "wwr",
+   "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
+   "company": "Modsquad",
+   "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "category": "Customer support",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: USA URL: https://modsquad.com/ We Could Use Someone Like You in Our Crew. Note: Candidates may reside in any country, provided they are legally authorized to work in their country of residence. ModSquad has partnered with a leading music streaming platform and is lo...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "fixed",
+    "tz": "PT",
+    "note": "12:00 AM - 9:00 AM PT converted",
+    "local": "00:00-09:00",
+    "sast": "10:00-19:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior Cybersecurity Engineer",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are seeking a Senior Cybersecurity Engineer to design, implement, and strengthen security controls across cloud infrastructure, networks, identities, and enterprise applications. In this hand...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CET",
+    "note": "CET mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "10:00-18:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devsecops-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are looking for a Senior DevSecOps Engineer to embed automated security controls directly into their software development lifecycle (SDLC) and cloud infrastructure. In this role, you will bri...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CET",
+    "note": "CET mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "10:00-18:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-dynamics-365-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior Microsoft Dynamics 365 Developer",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-dynamics-365-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for an expert Senior D365 Developer to act as a technical architect and lead developer across an enterprise Microsoft ecosystem for one of our clients. You are a perfect candidate if you are growth-orient...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CET",
+    "note": "CET mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "10:00-18:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "wwr",
+   "title": "Senior Backend Developer (Python)",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products. What we...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CET",
+    "note": "CET mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "10:00-18:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "source": "wwr",
+   "title": "Senior DevOps Engineer (Azure)",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Azure DevOps Engineer for one of our clients who would be responsible for ensuring the reliability, security, and scalability of Azure-based systems. You are a perfect candidate if you are gr...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CET",
+    "note": "CET mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "10:00-18:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-snowflake-developer-data-architect?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior Snowflake Developer (Data Architect)",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-snowflake-developer-data-architect?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Snowflake Developer to lead the architecture and optimization of a cloud data platform for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, an...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are seeking a Senior Data Engineer with deep expertise in PySpark to design, build, and optimize large-scale distributed data pipelines and modern cloud data architectures. In this hands-on t...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior Microsoft Power BI Developer",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Microsoft Power BI developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting produ...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CET",
+    "note": "CET mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "10:00-18:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior Machine Learning Engineer",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior ML engineer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products and growth fe...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "assumed",
+    "tz": "CET",
+    "note": "CET mentioned, assuming 9am to 5pm",
+    "local": "09:00-17:00",
+    "sast": "10:00-18:00",
+    "late": false
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "title": "Senior dbt Developer (Analytics Engineer)",
+   "company": "Proxify AB",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior dbt Developer to lead the transformation of our clients' raw enterprise data into clean, high-performance, business-ready data models. In this role, you will own our clients' dbt architecture...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
     "method": "rules"
    },
    "hours": {
@@ -131,8 +417,8 @@
     "currency": "USD",
     "usd_month_low": 3900,
     "usd_month_high": 6500,
-    "net_zar_low": 50920,
-    "net_zar_high": 78385
+    "net_zar_low": 51094,
+    "net_zar_high": 78665
    },
    "flags": []
   },
@@ -146,32 +432,6 @@
    "posted": "2026-12-28",
    "location": "Anywhere in the World",
    "snippet": "Headquarters: India URL: https://serpnames.com/ Company: SerpNames Location: Fully Remote Type: Full-time, Long-term About Us SerpNames is a marketplace for premium aged domains that helps SEO professionals, agencies, and businesses improve their search visibility and rankings. L...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "wwr",
-   "title": "Remote Event Operations Specialist",
-   "company": "LC GROUP",
-   "url": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "category": "Customer support",
-   "posted": "2026-12-28",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: URL: http://prolcgroup.com This is a remote position. We’re looking for a detail-driven Remote Event Operations Specialist to support the coordination of high-impact, client-facing events. In this role, you’ll play a key part in keeping major event operations runnin...",
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Anywhere in the World",
@@ -218,8 +478,8 @@
     "currency": "USD",
     "usd_month_low": 2000,
     "usd_month_high": 2000,
-    "net_zar_low": 29237,
-    "net_zar_high": 29237
+    "net_zar_low": 29338,
+    "net_zar_high": 29338
    },
    "flags": []
   },
@@ -406,41 +666,6 @@
    "flags": []
   },
   {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "title": "Python Coding AI Trainer",
-   "company": "Code4AI",
-   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "category": "AI training",
-   "posted": "2026-12-19",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": {
-    "low": 55.0,
-    "high": 125.0,
-    "period": "hour",
-    "currency": "USD",
-    "usd_month_low": 7150,
-    "usd_month_high": 16250,
-    "net_zar_low": 85243,
-    "net_zar_high": 175683
-   },
-   "flags": []
-  },
-  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
    "title": "Part Time: Growth & Marketing Manager",
@@ -502,32 +727,6 @@
    "posted": "2026-12-16",
    "location": "Anywhere in the World",
    "snippet": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance (DeFi), blockchain tec...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "title": "Healthcare Sales Specialist",
-   "company": "Oasis Marketing Solutions",
-   "url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "category": "Sales / lead gen",
-   "posted": "2026-12-15",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Pearland, TX URL: https://oasismarketingsolutions.com/ Oasis Marketing Solutions is a nationwide call center with 17 years of strong client relationships. Our sales team is growing, and we're looking for friendly, motivated people to join us! You will call seniors,...",
    "eligibility": {
     "label": "Open",
     "evidence": "Location: Anywhere in the World",
@@ -805,32 +1004,6 @@
    "flags": []
   },
   {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "wwr",
-   "title": "Technical Program Manager - Business Systems",
-   "company": "JetBrains",
-   "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "category": "Other",
-   "posted": "2026-12-09",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Berlin, Germany; Limassol, Cyprus; Madrid, Spain; Munich, Germany; Paphos, Cyprus; Prague, Czech Republic; Remote, Germany; Warsaw, Poland; Yerevan, Armenia About JetBrains We create intelligent software development tools for developers and teams. More than 15 milli...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-switchboard?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
    "source": "wwr",
    "title": "Engineering Manager, Switchboard",
@@ -886,8 +1059,8 @@
     "currency": "USD",
     "usd_month_low": 2083,
     "usd_month_high": 2917,
-    "net_zar_low": 30265,
-    "net_zar_high": 40076
+    "net_zar_low": 30370,
+    "net_zar_high": 40212
    },
    "flags": []
   },
@@ -973,8 +1146,8 @@
     "currency": "USD",
     "usd_month_low": 6500,
     "usd_month_high": 9750,
-    "net_zar_low": 78385,
-    "net_zar_high": 111756
+    "net_zar_low": 78665,
+    "net_zar_high": 112147
    },
    "flags": []
   },
@@ -1034,87 +1207,9 @@
     "currency": "USD",
     "usd_month_low": 1667,
     "usd_month_high": 2917,
-    "net_zar_low": 25071,
-    "net_zar_high": 40076
+    "net_zar_low": 25161,
+    "net_zar_high": 40212
    },
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "title": "Copy Writer",
-   "company": "Contra",
-   "url": "https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "category": "Content / transcription",
-   "posted": "2026-12-01",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: San Francisco, CA URL: http://bit.ly/3kLhMdk About Contra Labs Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their tools across design, video, development, and beyond. Our research i...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "title": "Content writer",
-   "company": "Contra",
-   "url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "category": "Content / transcription",
-   "posted": "2026-12-01",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: San Francisco, CA URL: http://bit.ly/3kLhMdk About Contra Labs Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their tools across design, video, development, and beyond. Our research i...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "wwr",
-   "title": "Community Specialist (Support & Social Media) - Remote",
-   "company": "Meowtel",
-   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "category": "Customer support",
-   "posted": "2026-12-01",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting app in the U.S., and w...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Anywhere in the World",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "assumed",
-    "tz": "PT",
-    "note": "PT mentioned, assuming 9am to 5pm",
-    "local": "09:00-17:00",
-    "sast": "19:00-03:00",
-    "late": true
-   },
-   "pay": null,
    "flags": []
   },
   {
@@ -1172,6 +1267,32 @@
    "flags": [
     "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share). Headquarters: Salt Lake"
    ]
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/micro1/jobs/humanitarian-aid-representative-3762675148",
+   "source": "himalayas",
+   "title": "Humanitarian Aid Representative",
+   "company": "micro1",
+   "url": "https://himalayas.app/companies/micro1/jobs/humanitarian-aid-representative-3762675148?utm_source=api",
+   "category": "Other",
+   "posted": "2026-12-31",
+   "location": "",
+   "snippet": "Role Title: Humanitarian Aid Representative Role Type: Contractor Location: Remote micro1 is engaging Humanitarian Aid Representatives to contribute to a customer's impactful project focusing on global relief and social betterment. In this role, you'll apply your expertise to hel...",
+   "eligibility": {
+    "label": "Likely",
+    "evidence": "Humanitarian Aid Representative Role Type: Contractor Location: Remote micro1 is engaging Humanitarian Aid",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
   },
   {
    "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -1255,50 +1376,24 @@
     "currency": "USD",
     "usd_month_low": 2500,
     "usd_month_high": 4167,
-    "net_zar_low": 35308,
-    "net_zar_high": 53768
+    "net_zar_low": 35425,
+    "net_zar_high": 53948
    },
    "flags": []
   },
   {
-   "id": "remoteok:1139413",
+   "id": "remoteok:1139586",
    "source": "remoteok",
-   "title": "Solutions Architect - Israel",
-   "company": "ClickHouse",
-   "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413",
-   "category": "Customer support",
-   "posted": "2026-12-22",
-   "location": "EMEA",
-   "snippet": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse....",
-   "eligibility": {
-    "label": "Likely",
-    "evidence": "Location: EMEA",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "title": "Live Show Producer (Remote - Canada)",
-   "company": "Turtles",
-   "url": "https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "category": "Other",
-   "posted": "2026-12-29",
-   "location": "Anywhere in the World",
-   "snippet": "Headquarters: New York URL: https://www.turtles.com/ Live Show Producer Run our live shopping shows from behind the scenes and make every one of them great. Remote (Canada) · full-time · Turtles Live Location: Remote Canada Compensation: CA$6,250/month We're looking to fill this...",
+   "title": "Lead Salesforce Developer",
+   "company": "Fundingo",
+   "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-30",
+   "location": "",
+   "snippet": "ABOUT THE ROLE Fundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integration...",
    "eligibility": {
     "label": "Unclear",
-    "evidence": "Location: Anywhere in the World | Title: Live Show Producer (Remote - Canada)",
+    "evidence": "",
     "method": "rules"
    },
    "hours": {
@@ -1310,14 +1405,49 @@
     "note": "No hours stated"
    },
    "pay": {
-    "low": 6250.0,
-    "high": 6250.0,
-    "period": "month",
+    "low": 130000.0,
+    "high": 160000.0,
+    "period": "year",
     "currency": "USD",
-    "usd_month_low": 6250,
-    "usd_month_high": 6250,
-    "net_zar_low": 75748,
-    "net_zar_high": 75748
+    "usd_month_low": 10833,
+    "usd_month_high": 13333,
+    "net_zar_low": 122845,
+    "net_zar_high": 147533
+   },
+   "flags": []
+  },
+  {
+   "id": "remoteok:1139578",
+   "source": "remoteok",
+   "title": "Founding Software Engineer",
+   "company": "Neuroscale AI",
+   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+   "category": "Tech / QA / dev",
+   "posted": "2026-12-29",
+   "location": "",
+   "snippet": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetak...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "flexible",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "Flexible or asynchronous hours"
+   },
+   "pay": {
+    "low": 150000.0,
+    "high": 200000.0,
+    "period": "year",
+    "currency": "USD",
+    "usd_month_low": 12500,
+    "usd_month_high": 16667,
+    "net_zar_low": 139304,
+    "net_zar_high": 180450
    },
    "flags": []
   },
@@ -1377,8 +1507,8 @@
     "currency": "USD",
     "usd_month_low": 1500,
     "usd_month_high": 2500,
-    "net_zar_low": 22865,
-    "net_zar_high": 35308
+    "net_zar_low": 22946,
+    "net_zar_high": 35425
    },
    "flags": []
   },
@@ -1412,8 +1542,8 @@
     "currency": "USD",
     "usd_month_low": 16667,
     "usd_month_high": 20000,
-    "net_zar_low": 179781,
-    "net_zar_high": 212563
+    "net_zar_low": 180450,
+    "net_zar_high": 213366
    },
    "flags": []
   },
@@ -1473,8 +1603,8 @@
     "currency": "USD",
     "usd_month_low": 4333,
     "usd_month_high": 4333,
-    "net_zar_low": 55527,
-    "net_zar_high": 55527
+    "net_zar_low": 55713,
+    "net_zar_high": 55713
    },
    "flags": []
   },
