@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T10:48:05+00:00",
+  "generated_at": "2027-01-01T10:59:23+00:00",
   "sample": false,
-  "fx": 17.95,
+  "fx": 18.02,
   "hours_per_week": 30.0,
   "tax": {
    "year": "2025/26",
@@ -39,12 +39,12 @@
    ]
   },
   "counts": {
-   "Open": 44,
-   "Likely": 4,
-   "Unclear": 13,
+   "Open": 45,
+   "Likely": 2,
+   "Unclear": 18,
    "Excluded": 218
   },
-  "screened": 279,
+  "screened": 283,
   "sources": {
    "remotive": {
     "name": "Remotive",
@@ -75,6 +75,67 @@
   }
  },
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/aci-worldwide/jobs/sr-solution-consultant-8240046206",
+   "source": "himalayas",
+   "title": "Sr Solution Consultant",
+   "company": "ACI Worldwide",
+   "url": "https://himalayas.app/companies/aci-worldwide/jobs/sr-solution-consultant-8240046206?utm_source=api",
+   "category": "Sales / lead gen",
+   "posted": "2027-01-01",
+   "location": "South Africa",
+   "snippet": "Powering the world’s payments ecosystem ACI powers the payments ecosystem – globally, and you power ACI. You’ll innovate, collaborate, and grow – in an energetic technology culture with decades of proven success. ACI’ers – in all roles and levels – are truly your colleagues and m...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: South Africa",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "wwr",
+   "title": "Customer Implementation Analyst",
+   "company": "POS+",
+   "url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "category": "Customer support",
+   "posted": "2026-12-31",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Remote / USA URL: https://www.posplus.org/ Location: Remote (US Time Zones) Employment Type: Independent Contractor Schedule: 8-hour shift w/ breaks (rotating coverage, 7:00 AM – 7:00 PM CT window) Compensation: $15 / hour Reports To: Head of Operations Company: POS...",
+   "eligibility": {
+    "label": "Open",
+    "evidence": "Location: Anywhere in the World",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "fixed",
+    "tz": "CT",
+    "note": "7:00 AM – 7:00 PM CT converted",
+    "local": "07:00-19:00",
+    "sast": "15:00-03:00",
+    "late": true
+   },
+   "pay": {
+    "low": 15.0,
+    "high": 15.0,
+    "period": "hour",
+    "currency": "USD",
+    "usd_month_low": 1950,
+    "usd_month_high": 1950,
+    "net_zar_low": 28805,
+    "net_zar_high": 28805
+   },
+   "flags": []
+  },
   {
    "id": "remoteok:1139589",
    "source": "remoteok",
@@ -417,8 +478,8 @@
     "currency": "USD",
     "usd_month_low": 3900,
     "usd_month_high": 6500,
-    "net_zar_low": 51094,
-    "net_zar_high": 78665
+    "net_zar_low": 51247,
+    "net_zar_high": 78913
    },
    "flags": []
   },
@@ -478,8 +539,8 @@
     "currency": "USD",
     "usd_month_low": 2000,
     "usd_month_high": 2000,
-    "net_zar_low": 29338,
-    "net_zar_high": 29338
+    "net_zar_low": 29427,
+    "net_zar_high": 29427
    },
    "flags": []
   },
@@ -1059,8 +1120,8 @@
     "currency": "USD",
     "usd_month_low": 2083,
     "usd_month_high": 2917,
-    "net_zar_low": 30370,
-    "net_zar_high": 40212
+    "net_zar_low": 30463,
+    "net_zar_high": 40333
    },
    "flags": []
   },
@@ -1146,8 +1207,8 @@
     "currency": "USD",
     "usd_month_low": 6500,
     "usd_month_high": 9750,
-    "net_zar_low": 78665,
-    "net_zar_high": 112147
+    "net_zar_low": 78913,
+    "net_zar_high": 112493
    },
    "flags": []
   },
@@ -1175,41 +1236,6 @@
     "note": "Flexible or asynchronous hours"
    },
    "pay": null,
-   "flags": []
-  },
-  {
-   "id": "remotive:1749306",
-   "source": "remotive",
-   "title": "Freelance Copywriter",
-   "company": "Coalition Technologies",
-   "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-   "category": "Content / transcription",
-   "posted": "2026-12-02",
-   "location": "Worldwide",
-   "snippet": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong research ability, a...",
-   "eligibility": {
-    "label": "Open",
-    "evidence": "Location: Worldwide",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "assumed",
-    "tz": "CT",
-    "note": "CT mentioned, assuming 9am to 5pm",
-    "local": "09:00-17:00",
-    "sast": "17:00-01:00",
-    "late": true
-   },
-   "pay": {
-    "low": 20000.0,
-    "high": 35000.0,
-    "period": "year",
-    "currency": "USD",
-    "usd_month_low": 1667,
-    "usd_month_high": 2917,
-    "net_zar_low": 25161,
-    "net_zar_high": 40212
-   },
    "flags": []
   },
   {
@@ -1269,32 +1295,6 @@
    ]
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/micro1/jobs/humanitarian-aid-representative-3762675148",
-   "source": "himalayas",
-   "title": "Humanitarian Aid Representative",
-   "company": "micro1",
-   "url": "https://himalayas.app/companies/micro1/jobs/humanitarian-aid-representative-3762675148?utm_source=api",
-   "category": "Other",
-   "posted": "2026-12-31",
-   "location": "",
-   "snippet": "Role Title: Humanitarian Aid Representative Role Type: Contractor Location: Remote micro1 is engaging Humanitarian Aid Representatives to contribute to a customer's impactful project focusing on global relief and social betterment. In this role, you'll apply your expertise to hel...",
-   "eligibility": {
-    "label": "Likely",
-    "evidence": "Humanitarian Aid Representative Role Type: Contractor Location: Remote micro1 is engaging Humanitarian Aid",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
    "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
    "source": "wwr",
    "title": "Staff Product Designer, AI Automations and Events",
@@ -1347,18 +1347,70 @@
    "flags": []
   },
   {
-   "id": "remoteok:1139436",
-   "source": "remoteok",
-   "title": "Video Editor",
-   "company": "Awe Inspired",
-   "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
-   "category": "Content / transcription",
-   "posted": "2026-12-22",
-   "location": "",
-   "snippet": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, a...",
+   "id": "himalayas:https://himalayas.app/companies/job-duck/jobs/v101-legal-executive-assistant-8170298581",
+   "source": "himalayas",
+   "title": "V101- Legal Executive Assistant",
+   "company": "Job Duck",
+   "url": "https://himalayas.app/companies/job-duck/jobs/v101-legal-executive-assistant-8170298581?utm_source=api",
+   "category": "Virtual assistant",
+   "posted": "2027-01-01",
+   "location": "Brazil, South Africa, United States",
+   "snippet": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential. We connect you with rewarding, remote job opportunities with US-based employers who recognize and appreciate your skills, allowing you to not just survive but t...",
    "eligibility": {
-    "label": "Likely",
-    "evidence": "the US) Engaged as a full-time international contractor through Deel, paid monthly in USD To Apply Please fill out",
+    "label": "Unclear",
+    "evidence": "Location: Brazil, South Africa, United States | you with rewarding, remote job opportunities with US-based employers who recognize and appreciate your skills,",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "fixed",
+    "tz": "PST",
+    "note": "8:30 a.m. to 5:30 p.m. PST converted",
+    "local": "08:30-17:30",
+    "sast": "18:30-03:30",
+    "late": true
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/reworks-solutions/jobs/authorizations-specialist-823691351",
+   "source": "himalayas",
+   "title": "Authorizations Specialist",
+   "company": "ReWorks Solutions",
+   "url": "https://himalayas.app/companies/reworks-solutions/jobs/authorizations-specialist-823691351?utm_source=api",
+   "category": "Tech / QA / dev",
+   "posted": "2027-01-01",
+   "location": "South Africa",
+   "snippet": "About the Role Are you an experienced ABA healthcare professional with a natural eye for detail, strong critical-thinking skills and a passion for maintaining high clinical quality standards? We are looking for an ABA Quality Assurance & Authorizations Specialist to support a US-...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "Location: South Africa | & Authorizations Specialist to support a US-based Applied Behaviour Analysis (ABA) organisation by reviewing",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/tutorabc-global-ltd/jobs/part-time-remote-esl-teacher-materials-students-provided",
+   "source": "himalayas",
+   "title": "Part-time Remote ESL Teacher – Materials & Students Provided",
+   "company": "TutorABC Global Ltd.",
+   "url": "https://himalayas.app/companies/tutorabc-global-ltd/jobs/part-time-remote-esl-teacher-materials-students-provided?utm_source=api",
+   "category": "Other",
+   "posted": "2027-01-01",
+   "location": "",
+   "snippet": "Why Teach with TutorABC Global? A. Earn up to USD 15 per 45-minute class , and up to USD 36 per 25-minute specialized class as you grow with us. 45-minute standard class: up to USD 15 Specialized class: up to USD 36 per 25 minutes (based on qualifications, performance, availabili...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "",
     "method": "rules"
    },
    "hours": {
@@ -1369,16 +1421,59 @@
     "late": false,
     "note": "Flexible or asynchronous hours"
    },
-   "pay": {
-    "low": 30000.0,
-    "high": 50000.0,
-    "period": "year",
-    "currency": "USD",
-    "usd_month_low": 2500,
-    "usd_month_high": 4167,
-    "net_zar_low": 35425,
-    "net_zar_high": 53948
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pigment-is/jobs/in-house-creator",
+   "source": "himalayas",
+   "title": "In-House Creator",
+   "company": "Pigment",
+   "url": "https://himalayas.app/companies/pigment-is/jobs/in-house-creator?utm_source=api",
+   "category": "Content / transcription",
+   "posted": "2027-01-01",
+   "location": "",
+   "snippet": "We're hiring multiple people to make videos and written content with us. It's fully remote, fully flexible, and pays $1,000 to $2,500 a month. About Us and Your Team Pigment helps people find work that fits them. We make two things: the Career Self-Discovery Assessment, which sho...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "",
+    "method": "rules"
    },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
+   "flags": []
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/vivistock/jobs/website-tester-freelance",
+   "source": "himalayas",
+   "title": "Website Tester (Freelance)",
+   "company": "Vivistock",
+   "url": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api",
+   "category": "Tech / QA / dev",
+   "posted": "2027-01-01",
+   "location": "",
+   "snippet": "We are looking for one person who tests our stock media shop and tells us clearly what is broken, confusing or badly designed. You choose one focus: usability, design or security. You use the shop like a customer: search, sign up, look at sets and templates. Then you send us a cl...",
+   "eligibility": {
+    "label": "Unclear",
+    "evidence": "",
+    "method": "rules"
+   },
+   "hours": {
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
+   },
+   "pay": null,
    "flags": []
   },
   {
@@ -1411,8 +1506,8 @@
     "currency": "USD",
     "usd_month_low": 10833,
     "usd_month_high": 13333,
-    "net_zar_low": 122845,
-    "net_zar_high": 147533
+    "net_zar_low": 123230,
+    "net_zar_high": 148006
    },
    "flags": []
   },
@@ -1446,8 +1541,8 @@
     "currency": "USD",
     "usd_month_low": 12500,
     "usd_month_high": 16667,
-    "net_zar_low": 139304,
-    "net_zar_high": 180450
+    "net_zar_low": 139747,
+    "net_zar_high": 181041
    },
    "flags": []
   },
@@ -1507,8 +1602,8 @@
     "currency": "USD",
     "usd_month_low": 1500,
     "usd_month_high": 2500,
-    "net_zar_low": 22946,
-    "net_zar_high": 35425
+    "net_zar_low": 23018,
+    "net_zar_high": 35528
    },
    "flags": []
   },
@@ -1521,19 +1616,19 @@
    "category": "Customer support",
    "posted": "2026-12-23",
    "location": "",
-   "snippet": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The t...",
+   "snippet": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. We are looking for a reliable, customer-focused Customer Service Representative to join our team. In this role, you will serve as the voice of our company, helping customers navigate products, resolve i...",
    "eligibility": {
     "label": "Unclear",
     "evidence": "",
     "method": "rules"
    },
    "hours": {
-    "mode": "assumed",
-    "tz": "PT",
-    "note": "PT mentioned, assuming 9am to 5pm",
-    "local": "09:00-17:00",
-    "sast": "19:00-03:00",
-    "late": true
+    "mode": "unspecified",
+    "tz": null,
+    "local": null,
+    "sast": null,
+    "late": false,
+    "note": "No hours stated"
    },
    "pay": {
     "low": 200000.0,
@@ -1542,8 +1637,8 @@
     "currency": "USD",
     "usd_month_low": 16667,
     "usd_month_high": 20000,
-    "net_zar_low": 180450,
-    "net_zar_high": 213366
+    "net_zar_low": 181041,
+    "net_zar_high": 214076
    },
    "flags": []
   },
@@ -1603,8 +1698,8 @@
     "currency": "USD",
     "usd_month_low": 4333,
     "usd_month_high": 4333,
-    "net_zar_low": 55713,
-    "net_zar_high": 55713
+    "net_zar_low": 55878,
+    "net_zar_high": 55878
    },
    "flags": []
   },
