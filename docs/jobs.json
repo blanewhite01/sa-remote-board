@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T10:59:23+00:00",
+  "generated_at": "2027-01-02T10:17:15+00:00",
   "sample": false,
   "fx": 18.02,
   "hours_per_week": 30.0,
@@ -41,10 +41,10 @@
   "counts": {
    "Open": 45,
    "Likely": 2,
-   "Unclear": 18,
-   "Excluded": 218
+   "Unclear": 13,
+   "Excluded": 226
   },
-  "screened": 283,
+  "screened": 286,
   "sources": {
    "remotive": {
     "name": "Remotive",
@@ -76,18 +76,18 @@
  },
  "jobs": [
   {
-   "id": "himalayas:https://himalayas.app/companies/aci-worldwide/jobs/sr-solution-consultant-8240046206",
-   "source": "himalayas",
-   "title": "Sr Solution Consultant",
-   "company": "ACI Worldwide",
-   "url": "https://himalayas.app/companies/aci-worldwide/jobs/sr-solution-consultant-8240046206?utm_source=api",
-   "category": "Sales / lead gen",
-   "posted": "2027-01-01",
-   "location": "South Africa",
-   "snippet": "Powering the world’s payments ecosystem ACI powers the payments ecosystem – globally, and you power ACI. You’ll innovate, collaborate, and grow – in an energetic technology culture with decades of proven success. ACI’ers – in all roles and levels – are truly your colleagues and m...",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "title": "E-commerce & Operations Specialist (Shopify & AI)",
+   "company": "Dr. Dobias Healing Solutions Inc.",
+   "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "category": "Finance / billing",
+   "posted": "2027-01-02",
+   "location": "Anywhere in the World",
+   "snippet": "Headquarters: Canada URL: https://peterdobias.com Dr. Dobias Healing Solutions makes top-rated natural supplements and products for dogs (and the people who love them), backed by an outstanding reputation and thousands of five-star customer reviews. We're a small, organized, dog-...",
    "eligibility": {
     "label": "Open",
-    "evidence": "Location: South Africa",
+    "evidence": "Location: Anywhere in the World",
     "method": "rules"
    },
    "hours": {
@@ -131,8 +131,8 @@
     "currency": "USD",
     "usd_month_low": 1950,
     "usd_month_high": 1950,
-    "net_zar_low": 28805,
-    "net_zar_high": 28805
+    "net_zar_low": 28806,
+    "net_zar_high": 28806
    },
    "flags": []
   },
@@ -478,8 +478,8 @@
     "currency": "USD",
     "usd_month_low": 3900,
     "usd_month_high": 6500,
-    "net_zar_low": 51247,
-    "net_zar_high": 78913
+    "net_zar_low": 51248,
+    "net_zar_high": 78914
    },
    "flags": []
   },
@@ -1207,8 +1207,8 @@
     "currency": "USD",
     "usd_month_low": 6500,
     "usd_month_high": 9750,
-    "net_zar_low": 78913,
-    "net_zar_high": 112493
+    "net_zar_low": 78914,
+    "net_zar_high": 112495
    },
    "flags": []
   },
@@ -1347,136 +1347,6 @@
    "flags": []
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/job-duck/jobs/v101-legal-executive-assistant-8170298581",
-   "source": "himalayas",
-   "title": "V101- Legal Executive Assistant",
-   "company": "Job Duck",
-   "url": "https://himalayas.app/companies/job-duck/jobs/v101-legal-executive-assistant-8170298581?utm_source=api",
-   "category": "Virtual assistant",
-   "posted": "2027-01-01",
-   "location": "Brazil, South Africa, United States",
-   "snippet": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential. We connect you with rewarding, remote job opportunities with US-based employers who recognize and appreciate your skills, allowing you to not just survive but t...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "Location: Brazil, South Africa, United States | you with rewarding, remote job opportunities with US-based employers who recognize and appreciate your skills,",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "fixed",
-    "tz": "PST",
-    "note": "8:30 a.m. to 5:30 p.m. PST converted",
-    "local": "08:30-17:30",
-    "sast": "18:30-03:30",
-    "late": true
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/reworks-solutions/jobs/authorizations-specialist-823691351",
-   "source": "himalayas",
-   "title": "Authorizations Specialist",
-   "company": "ReWorks Solutions",
-   "url": "https://himalayas.app/companies/reworks-solutions/jobs/authorizations-specialist-823691351?utm_source=api",
-   "category": "Tech / QA / dev",
-   "posted": "2027-01-01",
-   "location": "South Africa",
-   "snippet": "About the Role Are you an experienced ABA healthcare professional with a natural eye for detail, strong critical-thinking skills and a passion for maintaining high clinical quality standards? We are looking for an ABA Quality Assurance & Authorizations Specialist to support a US-...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "Location: South Africa | & Authorizations Specialist to support a US-based Applied Behaviour Analysis (ABA) organisation by reviewing",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/tutorabc-global-ltd/jobs/part-time-remote-esl-teacher-materials-students-provided",
-   "source": "himalayas",
-   "title": "Part-time Remote ESL Teacher – Materials & Students Provided",
-   "company": "TutorABC Global Ltd.",
-   "url": "https://himalayas.app/companies/tutorabc-global-ltd/jobs/part-time-remote-esl-teacher-materials-students-provided?utm_source=api",
-   "category": "Other",
-   "posted": "2027-01-01",
-   "location": "",
-   "snippet": "Why Teach with TutorABC Global? A. Earn up to USD 15 per 45-minute class , and up to USD 36 per 25-minute specialized class as you grow with us. 45-minute standard class: up to USD 15 Specialized class: up to USD 36 per 25 minutes (based on qualifications, performance, availabili...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "flexible",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "Flexible or asynchronous hours"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/pigment-is/jobs/in-house-creator",
-   "source": "himalayas",
-   "title": "In-House Creator",
-   "company": "Pigment",
-   "url": "https://himalayas.app/companies/pigment-is/jobs/in-house-creator?utm_source=api",
-   "category": "Content / transcription",
-   "posted": "2027-01-01",
-   "location": "",
-   "snippet": "We're hiring multiple people to make videos and written content with us. It's fully remote, fully flexible, and pays $1,000 to $2,500 a month. About Us and Your Team Pigment helps people find work that fits them. We make two things: the Career Self-Discovery Assessment, which sho...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/vivistock/jobs/website-tester-freelance",
-   "source": "himalayas",
-   "title": "Website Tester (Freelance)",
-   "company": "Vivistock",
-   "url": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api",
-   "category": "Tech / QA / dev",
-   "posted": "2027-01-01",
-   "location": "",
-   "snippet": "We are looking for one person who tests our stock media shop and tells us clearly what is broken, confusing or badly designed. You choose one focus: usability, design or security. You use the shop like a customer: search, sign up, look at sets and templates. Then you send us a cl...",
-   "eligibility": {
-    "label": "Unclear",
-    "evidence": "",
-    "method": "rules"
-   },
-   "hours": {
-    "mode": "unspecified",
-    "tz": null,
-    "local": null,
-    "sast": null,
-    "late": false,
-    "note": "No hours stated"
-   },
-   "pay": null,
-   "flags": []
-  },
-  {
    "id": "remoteok:1139586",
    "source": "remoteok",
    "title": "Lead Salesforce Developer",
@@ -1506,8 +1376,8 @@
     "currency": "USD",
     "usd_month_low": 10833,
     "usd_month_high": 13333,
-    "net_zar_low": 123230,
-    "net_zar_high": 148006
+    "net_zar_low": 123232,
+    "net_zar_high": 148008
    },
    "flags": []
   },
@@ -1541,8 +1411,8 @@
     "currency": "USD",
     "usd_month_low": 12500,
     "usd_month_high": 16667,
-    "net_zar_low": 139747,
-    "net_zar_high": 181041
+    "net_zar_low": 139749,
+    "net_zar_high": 181044
    },
    "flags": []
   },
@@ -1637,8 +1507,8 @@
     "currency": "USD",
     "usd_month_low": 16667,
     "usd_month_high": 20000,
-    "net_zar_low": 181041,
-    "net_zar_high": 214076
+    "net_zar_low": 181044,
+    "net_zar_high": 214079
    },
    "flags": []
   },
@@ -1698,8 +1568,8 @@
     "currency": "USD",
     "usd_month_low": 4333,
     "usd_month_high": 4333,
-    "net_zar_low": 55878,
-    "net_zar_high": 55878
+    "net_zar_low": 55879,
+    "net_zar_high": 55879
    },
    "flags": []
   },
